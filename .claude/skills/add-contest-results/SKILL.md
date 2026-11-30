@@ -70,6 +70,8 @@ These international olympiads use **two** files per year. Copy schema from the l
 
 Do **not** create a new `students.csv` row for every official contestant. Match the official name against `student_name` and `alias` (not US state). Country is not a US state. If a tracked student’s `state` is blank, you may set it to the official country name.
 
+Keep verified results for tracked students regardless of which country they represent. A US-based student can compete for another country; country alone is not a reason to remove a profile link. For ambiguous same-name matches, corroborate identity with school, team, or other official competition evidence. Leave unverified matches for review instead of automatically adding or deleting them.
+
 **`us_rank` and `mcp_rank`:** fill only for Country Code `USA`, ranked by total among matched US students (ties: official rank). Leave both blank for everyone else.
 
 - **IMO** results: `student_id`, `student_name`, `country`, `award`, `rank`, `us_rank`, `q1`–`q6`, `total`, `mcp_rank`. Awards like `Gold medal`. Source: `https://www.imo-official.org/year_individual_r.aspx` (western name order). Official CSV includes `Contestant Code`.

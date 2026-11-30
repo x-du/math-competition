@@ -20,7 +20,7 @@ This writes `docs/data.json` and `docs/competition_data.json` from the `database
 
 ### Data quality
 
-- **`scripts/check_all.py`** — Runs all six checks below in sequence; exits with status 1 if any fail. Run from repo root: `python scripts/check_all.py`.
+- **`scripts/check_all.py`** — Runs the repository checks and Python data regression tests; exits with status 1 if any fail. Run from repo root: `python scripts/check_all.py`.
 - **`scripts/check_mathcounts_national_students.py`** — Validates MATHCOUNTS National — Rankings: each student has ≤3 appearances and all grades distinct; prints only violations and exits with status 1 if any. Run from repo root: `python scripts/check_mathcounts_national_students.py`.
 - **`scripts/find_incomplete_students.py`** — Scans `database/students/students.csv` for students missing **state**, **gender**, or **grade_in_2026**. Writes results to `incomplete_students.json` (repo root) and prints only a summary of counts. Run from repo root: `python scripts/find_incomplete_students.py`.
 - **`scripts/check_csv_integrity.py`** — Checks every CSV under `database/` so each data row has the same number of columns as the header; prints only files with row-length violations plus a summary table, and exits with status 1 if any file has mismatched row lengths. Run from repo root: `python scripts/check_csv_integrity.py`.

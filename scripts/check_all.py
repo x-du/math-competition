@@ -68,6 +68,14 @@ def main() -> None:
         if result.returncode != 0:
             failed.append(script_name)
 
+    print("Running: Python data regression tests")
+    result = subprocess.run(
+        [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_*.py"],
+        cwd=str(REPO_ROOT),
+    )
+    if result.returncode != 0:
+        failed.append("Python data regression tests")
+
     if failed:
         print("FAILED:", ", ".join(failed))
         sys.exit(1)
