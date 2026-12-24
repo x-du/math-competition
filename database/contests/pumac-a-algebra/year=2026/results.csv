@@ -1,0 +1,33 @@
+student_id,student_name,team,team_id,year,division,rank,score,q1,q2,q3,q4,q5,q6,q7,q8,mcp_rank
+6,Jefferson Tiger Zhou,Minnesota Mitters,3,2026,A,1,13.337,1,1,1,1,0,1,0,0,1
+44,Krithik Manoharan,Texas Ramanujan,2,2026,A,2,13.049,1,1,1,1,1,0,0,0,2
+314,Neil Peter,Lehigh Valley Fire,11,2026,A,3,10.801,1,1,0,1,0,1,0,0,3
+814,Rayoon Kim,Lehigh Valley Fire,11,2026,A,4,10.663,1,1,1,0,1,0,0,0,4
+1025,Melvin Xu,Georgia Mathletes,13,2026,A,5,8.288,1,1,1,1,0,0,0,0,8
+833,Marty Ho,Georgia Mathletes,13,2026,A,5,8.288,1,1,1,1,0,0,0,0,8
+268,Kevin Yang,Washington Gold 1,7,2026,A,5,8.288,1,1,1,1,0,0,0,0,8
+211,Chenghao Hu,Random Math,8,2026,A,5,8.288,1,1,1,1,0,0,0,0,8
+7178,Albert Xu,BCA 1,26,2026,A,5,8.288,1,1,1,1,0,0,0,0,8
+242,Adam Ge,Lexington Alpha,10,2026,A,5,8.288,1,1,1,1,0,0,0,0,8
+1028,Jane Xie,Mad Hatter,20,2026,A,5,8.288,1,1,1,1,0,0,0,0,8
+236,Jennifer Zhou,Ohio ARML A,28,2026,A,12,8.127,1,1,0,0,1,0,0,0,12
+38,Andy Lu,Random Math,8,2026,A,13,7.147,0,0,0,1,1,0,0,0,13
+3638,Chengtian Cai,Queen of Hearts,25,2026,A,14,6.426,1,0,0,0,0,1,0,0,14
+1480,Samhith Dewal,Mass ARML Stars,29,2026,A,15,6.300,1,0,1,1,0,0,0,0,16.5
+229,Alex Sun,Texas Ramanujan,2,2026,A,15,6.300,1,0,1,1,0,0,0,0,16.5
+7184,Siting Jia,QingLong,4,2026,A,15,6.300,1,0,1,1,0,0,0,0,16.5
+6357,Yonis Gulleth,Lexington Beta,15,2026,A,15,6.300,1,0,1,1,0,0,0,0,16.5
+7179,Alexander Chang,Greenwich,30,2026,A,19,6.147,0,0,0,0,0,0,1,0,19
+1447,William Wu,Ultraviolet Catastrophe,31,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+6273,Siddharth Senthil,NCSSM Alpha,23,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+219,Grisham Paimagam,NCSSM Alpha,23,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+388,Aaron Smith,Lehigh Valley Fire,11,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+1331,Olivia Laido,Lehigh Valley Ice,22,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+33,Roger Zhen,Texas Ramanujan,2,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+7150,Arjun Shah,Texas Hardy,32,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+235,Paul Yoo,TJ A,5,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+1040,Nathan Mei,Motown All Stars,21,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+6418,Ryan Zhang,Oregon Math Circle,14,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+7041,Vince Srirattana,Lexington Beta,15,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+856,Roger Huang,Monk English 1435-gon,1,2026,A,20,5.902,1,1,1,0,0,0,0,0,26
+7185,Shanya Tissera,Queen of Hearts,25,2026,A,20,5.902,1,1,1,0,0,0,0,0,26

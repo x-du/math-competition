@@ -1,0 +1,43 @@
+student_id,team,team_id,student_name,year,division,rank,total_score,finals_score,test1,test2,mcp_rank
+7187,BCA 2,1,Zheng Tommy Yu,2026,B,1,3.543,12,16.662 (ALG),10.785 (CMB),1
+6816,Individuals Team 192,2,Yi Huang,2026,B,2,3.532,12,11.658 (NTY),15.884 (ALG),2
+861,Lions One,3,Derrick Chen,2026,B,3,3.452,21,11.414 (ALG),11.260 (CMB),3
+7232,Western Nassau,4,Benjamin Ton,2026,B,4,3.352,4,18.941 (CMB),14.595 (GEO),4
+7226,TEAM ESSENTIAL,5,Beomjoon Cho,2026,B,5,3.348,6,14.225 (ALG),15.065 (GEO),5
+844,Jericho A,6,Ryan Zhang,2026,B,6,3.331,20,12.329 (GEO),8.674 (NTY),6
+42,Individuals Team 193,7,Benjamin Song,2026,B,7,3.304,16,6.956 (NTY),14.225 (ALG),7
+1461,Hotchkiss,8,Dawson Park,2026,B,8,3.183,13,12.839 (ALG),5.523 (CMB),8
+7224,Sierra Canyon Trailblazers,9,Tianwei Chen,2026,B,9,3.167,8,14.595 (GEO),9.997 (ALG),9
+6833,Western Nassau,4,Jaden Zhu,2026,B,10,3.161,2,14.595 (GEO),15.431 (NTY),10
+798,WWPS A,10,Samuel Ding,2026,B,11,3.119,7,12.434 (ALG),8.994 (CMB),11
+6796,Western Nassau,4,Zhaoxi Chen,2026,B,12,3.023,6,8.150 (NTY),9.920 (CMB),12
+1593,Western Nassau,4,Aaron Xu,2026,B,13,3.007,6,8.610 (ALG),14.595 (GEO),13
+1038,MHSProfessionalJobbers,11,Jason Lu,2026,B,14,2.981,14,13.532 (ALG),3.112 (NTY),14
+1556,Ridge Mu Alpha Theta,12,Max Liang,2026,B,15,2.908,4,12.434 (ALG),8.674 (NTY),15
+7029,sharon eaglematicians,13,Alexander Liu,2026,B,16,2.817,7,12.619 (CMB),7.245 (GEO),16
+1521,Ward Melville High School,14,Harry Gao,2026,B,17,2.762,10,4.508 (GEO),12.447 (NTY),17
+6407,Individuals Team 192,2,Zale Zhang,2026,B,18,2.751,9,6.110 (GEO),10.728 (NTY),18
+7220,Pingry Blue Team,15,Charlie Yang,2026,B,19,2.750,7,1.718 (NTY),14.595 (GEO),19
+1470,Individuals Team 191,16,Tianze Qiu,2026,B,20,2.746,5,5.075 (ALG),14.595 (GEO),20
+1464,Jericho A,6,Kevin Yu,2026,B,21,2.690,6,9.281 (CMB),3.112 (NTY),21
+2161,Greater Boston,17,Karam Gill,2026,B,22,2.679,7,12.447 (NTY),2.909 (ALG),22
+1036,Greater Boston,17,Timur Kilybayev,2026,B,23,2.639,3,11.234 (GEO),7.281 (NTY),23
+4001,Nonstandard Deviation,18,Derek Li,2026,B,24,2.604,2,13.127 (ALG),5.690 (NTY),24
+7177,Not Great Valley,19,Daniel Wu,2026,B,25,2.553,5,11.260 (CMB),1.393 (NTY),25
+7202,Individuals Team 194,20,Jessie Liu,2026,B,26,2.512,8,12.839 (ALG),2.598 (GEO),26
+1564,Jericho A,6,Hanru Zhang,2026,B,27,2.445,4,9.281 (CMB),5.335 (GEO),27
+7203,Individuals Team 194,20,Lingwen Nolan He,2026,B,28,2.380,5,3.044 (GEO),9.868 (NTY),28
+1618,Orlando Science Orcas,21,Brayden Choi,2026,B,29,2.167,0,8.898 (ALG),12.447 (NTY),29
+1084,PHS Avocado,22,Maiya Qiu,2026,B,30,2.054,0,8.674 (NTY),5.523 (CMB),30
+2509,Greater Boston,17,Kennan Suen,2026,B,31,1.963,0,6.008 (CMB),10.606 (GEO),31
+7228,TEAM ESSENTIAL,5,Hyunseo Cho,2026,B,32,1.746,0,8.610 (ALG),8.968 (GEO),32
+7227,TEAM ESSENTIAL,5,DOWAN KIM,2026,B,33,1.695,0,2.598 (GEO),12.447 (NTY),33
+2487,sharon eaglematicians,13,Daniel Ge,2026,B,34,1.692,0,1.196 (ALG),12.619 (CMB),34
+1332,Wildcats Gold,23,Yunong Wu,2026,B,35,1.688,0,5.781 (GEO),8.674 (NTY),35
+2499,Nonstandard Deviation,18,Zi-Jie (Thomas) Ni,2026,B,36,1.676,0,9.148 (CMB),4.508 (GEO),36.5
+7229,The Tigers,24,TRISTAN BRIEN,2026,B,36,1.676,0,4.508 (GEO),9.148 (CMB),36.5
+1525,Ridge Mu Alpha Theta,12,Aaron Xie,2026,B,38,1.615,0,4.508 (GEO),8.674 (NTY),38
+7219,PRISMS Young Falcons,25,Sierra Zhang,2026,B,39,1.587,0,1.393 (NTY),10.268 (ALG),39
+6120,Gunn Math,26,Johann Qiu,2026,B,40,1.538,0,1.134 (GEO),9.148 (CMB),40
+7192,Greater Boston,17,Charlie Wang,2026,B,41,1.524,0,8.674 (NTY),2.598 (GEO),41
+7213,MoCoSwaggaSquad,27,Sam Easaw,2026,B,42,1.401,0,8.968 (GEO),2.909 (ALG),42

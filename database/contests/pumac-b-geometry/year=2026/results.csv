@@ -1,0 +1,31 @@
+student_id,team,team_id,student_name,year,division,rank,score,q1,q2,q3,q4,q5,q6,q7,q8,mcp_rank
+7226,TEAM ESSENTIAL,5,Beomjoon Cho,2026,B,1,15.065,1,1,1,1,1,0,1,0,1
+7232,Western Nassau,4,Benjamin Ton,2026,B,2,14.595,1,1,1,1,1,1,0,0,4.5
+1593,Western Nassau,4,Aaron Xu,2026,B,2,14.595,1,1,1,1,1,1,0,0,4.5
+6833,Western Nassau,4,Jaden Zhu,2026,B,2,14.595,1,1,1,1,1,1,0,0,4.5
+7220,Pingry Blue Team,15,Charlie Yang,2026,B,2,14.595,1,1,1,1,1,1,0,0,4.5
+7224,Sierra Canyon Trailblazers,9,Tianwei Chen,2026,B,2,14.595,1,1,1,1,1,1,0,0,4.5
+1470,Individuals Team 191,16,Tianze Qiu,2026,B,2,14.595,1,1,1,1,1,1,0,0,4.5
+844,Jericho A,6,Ryan Zhang,2026,B,8,12.329,1,1,1,0,1,0,1,0,8
+1036,Greater Boston,17,Timur Kilybayev,2026,B,9,11.234,1,1,1,1,0,1,0,0,9
+2509,Greater Boston,17,Kennan Suen,2026,B,10,10.606,1,1,1,1,1,0,0,0,10
+7228,TEAM ESSENTIAL,5,Hyunseo Cho,2026,B,11,8.968,1,1,1,0,0,0,1,0,11.5
+7213,MoCoSwaggaSquad,27,Sam Easaw,2026,B,11,8.968,1,1,1,0,0,0,1,0,11.5
+7194,Hotchkiss,8,Andrew Choi,2026,B,13,7.869,1,1,1,0,1,0,0,0,14.5
+2175,Millburn Mathematical Madpeople,28,Alethea Liu,2026,B,13,7.869,1,1,1,0,1,0,0,0,14.5
+222,MoCoSwaggaSquad,27,Yunbo Li,2026,B,13,7.869,1,1,1,0,1,0,0,0,14.5
+6358,Greater Boston,17,Max Wang,2026,B,13,7.869,1,1,1,0,1,0,0,0,14.5
+7231,Western Nassau,4,Aaron Jiang,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+7234,Western Nassau,4,Harrison Baek,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+7029,sharon eaglematicians,13,Alexander Liu,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+6213,Lexington Gamma,33,Chris Chen,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+1333,Athemath Owls,34,Shuyin Liu,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+243,WWPS A,10,Aarush Prasad,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+7230,WWPS A,10,Fanyue Zhou,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+7167,Falcons,35,Edward Fu,2026,B,17,7.245,1,1,1,1,0,0,0,0,20.5
+2194,Jericho B,36,Bowen Li,2026,B,25,6.588,1,1,0,0,0,1,0,0,25
+7214,North Armarouge,31,Sophie Wang,2026,B,26,6.110,0,1,1,1,0,0,0,0,27
+2186,Sierra Canyon Trailblazers,9,Thomas McCurley,2026,B,26,6.110,0,1,1,1,0,0,0,0,27
+6407,Individuals Team 192,2,Zale Zhang,2026,B,26,6.110,0,1,1,1,0,0,0,0,27
+6248,Nonstandard Deviation,18,Ethan Sun,2026,B,29,5.959,1,1,0,0,1,0,0,0,29.5
+859,PRISMS Young Falcons,25,Jay Wang,2026,B,29,5.959,1,1,0,0,1,0,0,0,29.5

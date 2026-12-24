@@ -1,0 +1,34 @@
+student_id,student_name,team,team_id,year,division,rank,score,q1,q2,q3,q4,q5,q6,q7,q8,mcp_rank
+3,Oron Wang,Monk English 1435-gon,1,2026,A,1,19.935,1,1,1,1,1,1,0,1,1
+13,Michael Zhao,All Aces Spade,6,2026,A,2,13.891,1,1,1,1,1,0,0,1,2.5
+56,Channing Yang,Texas Ramanujan,2,2026,A,2,13.891,1,1,1,1,1,0,0,1,2.5
+854,Ben Lu,Lehigh Valley Ice,22,2026,A,4,11.744,1,0,1,1,1,0,1,0,4
+44,Krithik Manoharan,Texas Ramanujan,2,2026,A,5,11.001,1,1,1,1,0,0,1,0,5
+221,Anderson Hao,TJ A,5,2026,A,6,10.669,1,1,1,0,1,0,1,0,6
+16,James Stewart,Texas Ramanujan,2,2026,A,7,9.981,0,1,1,0,1,0,0,1,7
+7182,Yeojun Oh,KYMA_2,27,2026,A,8,9.799,1,1,0,1,0,0,0,1,8
+849,Aiden Wei,Georgia Mathletes,13,2026,A,9,9.640,1,1,1,1,1,0,0,0,11
+6,Jefferson Tiger Zhou,Minnesota Mitters,3,2026,A,9,9.640,1,1,1,1,1,0,0,0,11
+319,Seabert Mao,Random Math,8,2026,A,9,9.640,1,1,1,1,1,0,0,0,11
+1049,Ryan Yin,TJ A,5,2026,A,9,9.640,1,1,1,1,1,0,0,0,11
+7186,Kushal Jonnadula,Random Math Red,18,2026,A,9,9.640,1,1,1,1,1,0,0,0,11
+204,Alexander Svoronos,PRISMS Falcons,24,2026,A,14,9.470,0,1,1,0,1,0,1,0,14
+246,Vincent Pirozzo,Motown All Stars,21,2026,A,15,8.957,1,1,0,0,1,0,1,0,15
+1298,Thomas Yao,Central Maryland United,33,2026,A,16,8.289,1,1,1,0,0,0,1,0,16
+323,Isaac Chan-Osborn,Ultraviolet Catastrophe,31,2026,A,17,8.003,1,0,1,1,1,0,0,0,17
+310,David Kim,Lexington Alpha,10,2026,A,18,7.927,1,1,0,1,1,0,0,0,18
+7183,Kevin Chen,Monk English 1435-gon,1,2026,A,19,7.320,1,0,0,0,1,0,1,0,19
+244,Jacob Khohayting,Florida Alligators,34,2026,A,20,7.260,1,1,1,1,0,0,0,0,22.5
+251,Joshua Khohayting,Florida Alligators,34,2026,A,20,7.260,1,1,1,1,0,0,0,0,22.5
+254,Tarun Rapaka,Texas Ramanujan,2,2026,A,20,7.260,1,1,1,1,0,0,0,0,22.5
+2717,Katherine Li,Think Academy A,35,2026,A,20,7.260,1,1,1,1,0,0,0,0,22.5
+372,Eric Shu,Think Academy A,35,2026,A,20,7.260,1,1,1,1,0,0,0,0,22.5
+3638,Chengtian Cai,Queen of Hearts,25,2026,A,20,7.260,1,1,1,1,0,0,0,0,22.5
+209,Hongming Allan Zhao,PRISMS Falcons,24,2026,A,26,7.164,1,0,1,0,0,0,0,1,26
+8,Vincent Wang,All Aces Spade,6,2026,A,27,6.928,1,1,1,0,1,0,0,0,30
+382,Jack Wang,Washington Gold 1,7,2026,A,27,6.928,1,1,1,0,1,0,0,0,30
+14,Nathan Liu,Texas Ramanujan,2,2026,A,27,6.928,1,1,1,0,1,0,0,0,30
+242,Adam Ge,Lexington Alpha,10,2026,A,27,6.928,1,1,1,0,1,0,0,0,30
+263,Jonathan Liu,Lexington Alpha,10,2026,A,27,6.928,1,1,1,0,1,0,0,0,30
+378,Daniel Jin,Mad Hatter,20,2026,A,27,6.928,1,1,1,0,1,0,0,0,30
+234,Nolan McDermott,White Rabbit,36,2026,A,27,6.928,1,1,1,0,1,0,0,0,30

@@ -1,0 +1,39 @@
+student_id,student_name,team,team_id,year,division,rank,score,q1,q2,q3,q4,q5,q6,q7,q8,mcp_rank
+77,Shunyao Yan,TJ A,5,2026,A,1,16.907,1,1,1,1,1,1,0,0,1
+56,Channing Yang,Texas Ramanujan,2,2026,A,2,14.680,1,1,1,0,1,1,0,0,2
+24,Ryan Chen,Washington Gold 1,7,2026,A,3,12.358,1,1,1,1,0,1,0,0,4
+204,Alexander Svoronos,PRISMS Falcons,24,2026,A,3,12.358,1,1,1,1,0,1,0,0,4
+394,Alexander Yang,WAMO,17,2026,A,3,12.358,1,1,1,1,0,1,0,0,4
+860,Saamik Agrawal,WAMO,17,2026,A,6,10.224,0,1,1,1,0,1,0,0,6
+363,Michael Luo,Minnesota Mitters,3,2026,A,7,8.333,0,1,1,0,1,0,0,0,7
+29,Patrick Du,TJ A,5,2026,A,8,8.272,0,1,0,1,1,0,0,0,8
+391,Watson Houck,NCSSM Alpha,23,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+16,James Stewart,Texas Ramanujan,2,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+914,Bryan Fu,Texas Littlewood,16,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+211,Chenghao Hu,Random Math,8,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+380,Chang Lu,QingLong,4,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+389,Keshav Karumbunathan,Oregon Math Circle,14,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+811,Brandon Ni,Lexington Alpha,10,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+265,James Wu,Lexington Beta,15,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+5789,Benjamin Muchnik,Queen of Hearts,25,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+7180,Jonathan Yu,Individuals Team 190,12,2026,A,9,8.144,1,1,1,1,0,0,0,0,13.5
+13,Michael Zhao,All Aces Spade,6,2026,A,19,7.936,0,1,0,1,0,1,0,0,19
+7181,Jaemin Shim,KYMA_1,37,2026,A,20,6.649,1,0,1,1,0,0,0,0,20.5
+268,Kevin Yang,Washington Gold 1,7,2026,A,20,6.649,1,0,1,1,0,0,0,0,20.5
+809,Advait Joshi,Big L Club,19,2026,A,22,6.045,0,1,0,0,1,0,0,0,22
+1025,Melvin Xu,Georgia Mathletes,13,2026,A,23,6.011,0,1,1,1,0,0,0,0,25
+229,Alex Sun,Texas Ramanujan,2,2026,A,23,6.011,0,1,1,1,0,0,0,0,25
+284,Alex Liu,TJ A,5,2026,A,23,6.011,0,1,1,1,0,0,0,0,25
+1481,Bohan Benny Wang,PRISMS Falcons,24,2026,A,23,6.011,0,1,1,1,0,0,0,0,25
+373,Patrick Sun,WAMO,17,2026,A,23,6.011,0,1,1,1,0,0,0,0,25
+323,Isaac Chan-Osborn,Ultraviolet Catastrophe,31,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+14,Nathan Liu,Texas Ramanujan,2,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+254,Tarun Rapaka,Texas Ramanujan,2,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+7150,Arjun Shah,Texas Hardy,32,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+2143,Max Li,Think Academy A,35,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+841,Shlok Mukund,Lexington Alpha,10,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+997,Ben Jump,Ohio ARML A,28,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+245,Corwin Eisenbeiss,Mad Hatter,20,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+1451,Mihir Kumar,White Rabbit,36,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+7186,Kushal Jonnadula,Random Math Red,18,2026,A,28,5.917,1,1,1,0,0,0,0,0,33
+6010,Pranav Krishnapuram,Random Math Red,18,2026,A,28,5.917,1,1,1,0,0,0,0,0,33

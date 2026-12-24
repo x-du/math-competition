@@ -1,0 +1,44 @@
+student_id,student_name,team,team_id,year,division,rank,total_score,finals_score,test1,test2,mcp_rank
+3,Oron Wang,Monk English 1435-gon,1,2026,A,1,3.707,14,13.155 (CMB),19.935 (GEO),1
+44,Krithik Manoharan,Texas Ramanujan,2,2026,A,2,3.546,12,13.049 (ALG),11.001 (GEO),2
+56,Channing Yang,Texas Ramanujan,2,2026,A,3,3.427,7,13.891 (GEO),14.680 (NTY),3
+363,Michael Luo,Minnesota Mitters,3,2026,A,4,3.235,7,13.155 (CMB),8.333 (NTY),4
+380,Chang Lu,QingLong,4,2026,A,5,3.227,7,13.155 (CMB),8.144 (NTY),5
+77,Shunyao Yan,TJ A,5,2026,A,6,3.206,4,9.945 (CMB),16.907 (NTY),6
+13,Michael Zhao,All Aces Spade,6,2026,A,7,3.158,6,7.936 (NTY),13.891 (GEO),7
+24,Ryan Chen,Washington Gold 1,7,2026,A,8,3.147,5,10.050 (CMB),12.358 (NTY),8
+8,Vincent Wang,All Aces Spade,6,2026,A,9,3.142,10,6.928 (GEO),10.050 (CMB),9
+6,Jefferson Tiger Zhou,Minnesota Mitters,3,2026,A,10,3.130,3,13.337 (ALG),9.640 (GEO),10
+211,Chenghao Hu,Random Math,8,2026,A,11,3.127,8,8.288 (ALG),8.144 (NTY),11
+29,Patrick Du,TJ A,5,2026,A,12,3.053,6,10.050 (CMB),8.272 (NTY),12
+839,Victor Yang,Phillips Academy,9,2026,A,13,3.010,10,3.783 (NTY),10.883 (CMB),13
+811,Brandon Ni,Lexington Alpha,10,2026,A,14,2.992,5,9.945 (CMB),8.144 (NTY),14
+233,Adam Smith,Lehigh Valley Fire,11,2026,A,15,2.976,11,1.377 (ALG),15.457 (CMB),15
+7180,Jonathan Yu,Individuals Team 190,12,2026,A,16,2.933,4,9.976 (CMB),8.144 (NTY),16
+849,Aiden Wei,Georgia Mathletes,13,2026,A,17,2.901,8,9.640 (GEO),3.629 (NTY),17
+389,Keshav Karumbunathan,Oregon Math Circle,14,2026,A,18,2.891,4,8.144 (NTY),9.101 (CMB),18
+265,James Wu,Lexington Beta,15,2026,A,19,2.884,5,8.144 (NTY),7.779 (CMB),19
+268,Kevin Yang,Washington Gold 1,7,2026,A,20,2.868,4,8.288 (ALG),6.649 (NTY),20
+914,Bryan Fu,Texas Littlewood,16,2026,A,21,2.847,5,5.752 (ALG),8.144 (NTY),21
+394,Alexander Yang,WAMO,17,2026,A,22,2.843,5,4.570 (CMB),12.358 (NTY),22
+7186,Kushal Jonnadula,Random Math Red,18,2026,A,23,2.839,4,9.640 (GEO),5.917 (NTY),23
+814,Rayoon Kim,Lehigh Valley Fire,11,2026,A,24,2.838,4,10.663 (ALG),3.579 (GEO),24
+809,Advait Joshi,Big L Club,19,2026,A,25,2.837,4,9.945 (CMB),6.045 (NTY),25
+314,Neil Peter,Lehigh Valley Fire,11,2026,A,26,2.802,4,10.801 (ALG),2.912 (GEO),26
+1028,Jane Xie,Mad Hatter,20,2026,A,27,2.729,5,8.288 (ALG),4.570 (CMB),27
+1460,Woojin Seong,Motown All Stars,21,2026,A,28,2.705,4,9.945 (CMB),3.723 (NTY),28
+833,Marty Ho,Georgia Mathletes,13,2026,A,29,2.700,3,8.288 (ALG),4.549 (GEO),29
+854,Ben Lu,Lehigh Valley Ice,22,2026,A,30,2.686,7,1.377 (ALG),11.744 (GEO),30
+1031,William Chen,Texas Littlewood,16,2026,A,31,2.672,4,9.945 (CMB),2.836 (GEO),31
+391,Watson Houck,NCSSM Alpha,23,2026,A,32,2.632,4,4.570 (CMB),8.144 (NTY),32
+319,Seabert Mao,Random Math,8,2026,A,33,2.599,3,9.640 (GEO),4.570 (CMB),33
+242,Adam Ge,Lexington Alpha,10,2026,A,34,2.553,1,8.288 (ALG),6.928 (GEO),34
+1049,Ryan Yin,TJ A,5,2026,A,35,2.531,5,1.377 (ALG),9.640 (GEO),35
+860,Saamik Agrawal,WAMO,17,2026,A,36,2.431,3,10.224 (NTY),1.377 (ALG),36
+204,Alexander Svoronos,PRISMS Falcons,24,2026,A,37,2.366,0,12.358 (NTY),9.470 (GEO),37
+221,Anderson Hao,TJ A,5,2026,A,38,2.275,1,2.386 (ALG),10.669 (GEO),38
+16,James Stewart,Texas Ramanujan,2,2026,A,39,2.232,0,9.981 (GEO),8.144 (NTY),39
+5789,Benjamin Muchnik,Queen of Hearts,25,2026,A,40,2.149,3,0.000 (CMB),8.144 (NTY),40
+1025,Melvin Xu,Georgia Mathletes,13,2026,A,41,2.119,0,8.288 (ALG),6.011 (NTY),41
+7178,Albert Xu,BCA 1,26,2026,A,42,1.950,0,8.288 (ALG),4.570 (CMB),42
+7182,Yeojun Oh,KYMA_2,27,2026,A,43,1.822,0,9.799 (GEO),1.496 (NTY),43

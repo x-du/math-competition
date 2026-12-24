@@ -1,0 +1,38 @@
+student_id,team,team_id,student_name,year,division,rank,score,q1,q2,q3,q4,q5,q6,q7,q8,mcp_rank
+7232,Western Nassau,4,Benjamin Ton,2026,B,1,18.941,0,1,1,1,1,1,1,0,1
+2487,sharon eaglematicians,13,Daniel Ge,2026,B,2,12.619,1,1,1,1,0,1,0,0,2.5
+7029,sharon eaglematicians,13,Alexander Liu,2026,B,2,12.619,1,1,1,1,0,1,0,0,2.5
+7177,Not Great Valley,19,Daniel Wu,2026,B,4,11.260,1,1,1,0,1,1,0,0,4.5
+861,Lions One,3,Derrick Chen,2026,B,4,11.260,1,1,1,0,1,1,0,0,4.5
+7187,BCA 2,1,Zheng Tommy Yu,2026,B,6,10.785,1,0,1,0,1,0,1,0,6
+6796,Western Nassau,4,Zhaoxi Chen,2026,B,7,9.920,0,1,1,0,1,1,0,0,7
+1464,Jericho A,6,Kevin Yu,2026,B,8,9.281,1,0,1,1,1,0,0,0,8.5
+1564,Jericho A,6,Hanru Zhang,2026,B,8,9.281,1,0,1,1,1,0,0,0,8.5
+2499,Nonstandard Deviation,18,Zi-Jie (Thomas) Ni,2026,B,10,9.148,1,1,1,1,0,0,0,0,11
+7229,The Tigers,24,TRISTAN BRIEN,2026,B,10,9.148,1,1,1,1,0,0,0,0,11
+6120,Gunn Math,26,Johann Qiu,2026,B,10,9.148,1,1,1,1,0,0,0,0,11
+798,WWPS A,10,Samuel Ding,2026,B,13,8.994,1,0,1,0,1,1,0,0,13
+2341,PHS Avocado,22,Leo Schwarz,2026,B,14,8.860,1,1,1,0,0,1,0,0,14
+7198,Individuals Team 192,2,Yuantao Tang,2026,B,15,8.356,0,0,0,0,1,0,0,1,15
+2149,WWPS A,10,Monish Saravana Kumar,2026,B,16,8.138,0,1,0,0,1,1,0,0,16
+6121,Nonstandard Deviation,18,Yakup Pala,2026,B,17,7.790,1,1,1,0,1,0,0,0,19.5
+1722,Nonstandard Deviation,18,Temujin Battulga,2026,B,17,7.790,1,1,1,0,1,0,0,0,19.5
+7221,Pingry Blue Team,15,Madelyn Zhu,2026,B,17,7.790,1,1,1,0,1,0,0,0,19.5
+4226,Ridge Mu Alpha Theta,12,Dylan Jiang,2026,B,17,7.790,1,1,1,0,1,0,0,0,19.5
+2295,Ridge Mu Alpha Theta,12,Lucas Ni,2026,B,17,7.790,1,1,1,0,1,0,0,0,19.5
+7189,Falcons,35,Ethan Fan,2026,B,17,7.790,1,1,1,0,1,0,0,0,19.5
+7212,MoCoSwaggaSquad,27,Melanie Fang,2026,B,23,7.519,0,1,1,0,0,1,0,0,23
+6213,Lexington Gamma,33,Chris Chen,2026,B,24,7.212,1,0,0,0,1,1,0,0,24
+2342,Ward Melville High School,14,Jason Yin,2026,B,25,6.881,1,0,1,1,0,0,0,0,25
+2201,Millburn Mathematical Madpeople,28,Florina Zhu,2026,B,26,6.449,0,1,1,0,1,0,0,0,26
+2276,PRISMS Young Falcons,25,Derek Li,2026,B,27,6.008,1,1,0,0,1,0,0,0,28
+2509,Greater Boston,17,Kennan Suen,2026,B,27,6.008,1,1,0,0,1,0,0,0,28
+6453,Individuals Team 193,7,Eric Yuan,2026,B,27,6.008,1,1,0,0,1,0,0,0,28
+1461,Hotchkiss,8,Dawson Park,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5
+2393,sharon eaglematicians,13,Alexander Amrhein,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5
+7235,Wildcats Gold,23,Oliver Jin,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5
+2197,Millburn Mathematical Madpeople 2,32,Bobby Qian,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5
+1084,PHS Avocado,22,Maiya Qiu,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5
+2972,MoCoSwaggaSquad,27,Christopher Wang,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5
+7167,Falcons,35,Edward Fu,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5
+7190,Falcons,35,Massimo Sheinin,2026,B,30,5.523,1,0,1,0,1,0,0,0,33.5

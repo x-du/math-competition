@@ -1,0 +1,35 @@
+student_id,student_name,team,team_id,year,division,rank,score,q1,q2,q3,q4,q5,q6,q7,q8,mcp_rank
+233,Adam Smith,Lehigh Valley Fire,11,2026,A,1,15.457,1,1,1,1,0,1,1,0,1
+363,Michael Luo,Minnesota Mitters,3,2026,A,2,13.155,1,1,1,1,1,1,0,0,3
+380,Chang Lu,QingLong,4,2026,A,2,13.155,1,1,1,1,1,1,0,0,3
+3,Oron Wang,Monk English 1435-gon,1,2026,A,2,13.155,1,1,1,1,1,1,0,0,3
+839,Victor Yang,Phillips Academy,9,2026,A,5,10.883,1,0,1,1,1,1,0,0,5
+8,Vincent Wang,All Aces Spade,6,2026,A,6,10.050,1,1,1,1,0,1,0,0,7
+24,Ryan Chen,Washington Gold 1,7,2026,A,6,10.050,1,1,1,1,0,1,0,0,7
+29,Patrick Du,TJ A,5,2026,A,6,10.050,1,1,1,1,0,1,0,0,7
+7180,Jonathan Yu,Individuals Team 190,12,2026,A,9,9.976,1,0,1,1,0,0,1,0,9
+809,Advait Joshi,Big L Club,19,2026,A,10,9.945,1,1,1,1,1,0,0,0,12
+1031,William Chen,Texas Littlewood,16,2026,A,10,9.945,1,1,1,1,1,0,0,0,12
+77,Shunyao Yan,TJ A,5,2026,A,10,9.945,1,1,1,1,1,0,0,0,12
+1460,Woojin Seong,Motown All Stars,21,2026,A,10,9.945,1,1,1,1,1,0,0,0,12
+811,Brandon Ni,Lexington Alpha,10,2026,A,10,9.945,1,1,1,1,1,0,0,0,12
+389,Keshav Karumbunathan,Oregon Math Circle,14,2026,A,15,9.101,1,0,1,0,1,1,0,0,15.5
+1802,Daniel Zhu,Harker Omega,38,2026,A,15,9.101,1,0,1,0,1,1,0,0,15.5
+1723,Gilbert Jiang,Think Academy A,35,2026,A,17,8.633,0,1,1,1,1,0,0,0,17
+6041,Tarun Gandhi,Random Math,8,2026,A,18,8.575,1,1,0,1,0,1,0,0,18
+33,Roger Zhen,Texas Ramanujan,2,2026,A,19,8.163,1,1,1,0,1,0,0,0,19.5
+862,Ethan Shi,Greenwich,30,2026,A,19,8.163,1,1,1,0,1,0,0,0,19.5
+41,Eddy Zhang,Lehigh Valley Fire,11,2026,A,21,7.779,1,0,1,1,0,1,0,0,22
+265,James Wu,Lexington Beta,15,2026,A,21,7.779,1,0,1,1,0,1,0,0,22
+322,Andrew Shi,Harker Omega,38,2026,A,21,7.779,1,0,1,1,0,1,0,0,22
+388,Aaron Smith,Lehigh Valley Fire,11,2026,A,24,7.674,1,0,1,1,1,0,0,0,25
+67,Andrew Shen,Texas Ramanujan,2,2026,A,24,7.674,1,0,1,1,1,0,0,0,25
+1021,Ryan Peng,Mad Hatter,20,2026,A,24,7.674,1,0,1,1,1,0,0,0,25
+271,Ethan Gu,All Aces Spade,6,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
+386,Stephen Cui,Washington Gold 1,7,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
+284,Alex Liu,TJ A,5,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
+821,Taiwen Feng,Motown All Stars,21,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
+863,William Xin,WAMO,17,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
+6219,Pascal Qin,Harker Omega,38,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
+1938,Lucas Yuan,Harker Omega,38,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
+30,Eric Dai,Individuals Team 189,39,2026,A,27,6.841,1,1,1,1,0,0,0,0,30.5
