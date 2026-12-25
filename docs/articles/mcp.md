@@ -75,7 +75,7 @@ Competitions are classified into four tiers — **2000**, **1000**, **500**, and
 | **HMMT November** | ~50 | Overall individual and subject (General, Theme) rankings. |
 | **PUMaC Division B** | ~36 | Overall individual and subject (Algebra, Combinatorics, Geometry, Number Theory) rankings. |
 | **USAJMO** | ~150 | USA Junior Mathematical Olympiad. Awards only (no individual ranks). |
-| **BMT** | ~10 | Berkeley Math Tournament — overall individual and subject (Algebra, Calculus, Discrete, Geometry) rankings. |
+| **BMT** | ~10 | Berkeley Math Tournament — Algebra, Calculus, Discrete, and Geometry. General is listed without MCP. |
 | **SMT** | ~10 | Stanford Math Tournament — General plus subject rounds (Algebra, Calculus, Discrete, Geometry). **General does not earn MCP.** Subject rounds earn MCP for all three award tiers: **Top Scores**, **Distinguished HM (Top 10%)**, and **Honorable Mention (Top 25%)**. |
 | **CMIMC** | ~10 | Carnegie Mellon competition — overall individual and subject (Algebra & NT, Combinatorics & CS, Geometry) rankings. |
 | **BAMO-12** | ~25 | Bay Area Mathematical Olympiad, high school division. |
@@ -194,7 +194,7 @@ The algorithm requires the **total competition size (N)** and **min_pts** for ea
 | **HMMT November** | 500 | ~720 | ~50 | Open | 10 |
 | **PUMaC Division A** | 1000 | ~180 | ~40–45 | Open | 10 |
 | **PUMaC Division B** | 500 | ~180 | ~32–48 | Open | 10 |
-| **BMT Individual** | 500 | ~630 | ~135–315 | Open | 10 |
+| **BMT Focus Tests (2026)** | 500 | 276–906 per test | 138–453 per test | Open | 10 |
 | **ARML Individual** | 1000 | ~1,600 | ~45–65 | Open | 10 |
 | **USAMO** | 1000 | ~280 | ~135–155 | Selective (AMC/AIME qualifiers) | 200 |
 | **AMM** | 1000 | ~500 | 129 | Selective (application/invitation) | 100 |
@@ -240,7 +240,7 @@ The `mcp_rank` column is pre-computed and stored in each subject test CSV, just 
 | HMMT November | `hmmt-nov` ~50 (100%) | General ~82, Theme ~50 (50% each) |
 | PUMaC Division A | `pumac-a` ~44 (100%) | `pumac-a-algebra` ~30, `pumac-a-combinator` ~31, `pumac-a-geometry` ~32, `pumac-a-number-theory` ~32 (50% each) |
 | PUMaC Division B | `pumac-b` ~36 (100%) | Algebra ~34, Combinatorics ~31, Geometry ~51, Number Theory ~30 (50% each) |
-| BMT | `bmt` ~10 (100%) | Algebra ~11, Calculus ~12, Discrete ~10, Geometry ~12 (50% each) |
+| BMT | General (no MCP) | Algebra, Calculus, Discrete, Geometry (50% each) |
 | SMT | General (no MCP) | Algebra, Calculus, Discrete, Geometry (50% each; Top + DHM + HM all earn MCP) |
 | CMIMC | `cmimc` ~10 (100%) | Algebra & NT ~10, Combinatorics & CS ~10, Geometry ~10 (50% each) |
 
@@ -384,7 +384,7 @@ Result files are discovered dynamically — all result CSVs within each competit
 | PUMaC A — Combinatorics | 1000 | 50% | rank |
 | PUMaC A — Geometry | 1000 | 50% | rank |
 | PUMaC A — Number Theory | 1000 | 50% | rank |
-| BMT Individual (overall) | 500 | 100% | bmt |
+| BMT General | — | 0% | record only |
 | BMT — Algebra | 500 | 50% | bmt |
 | BMT — Calculus | 500 | 50% | bmt |
 | BMT — Discrete | 500 | 50% | bmt |
@@ -435,7 +435,7 @@ All result CSVs are processed using the competition configuration. For each file
 - **`rank`**: numeric ranks with average-rank-for-ties.
 - **`award`**: award strings (Gold, Silver, Bronze, HM) mapped to positional blocks.
 - **`rank_mixed`**: numeric ranks followed by a non-numeric group (Honorable Mention for BAMO, DHM (Top 10%) for BrUMO).
-- **`bmt`**: BMT-specific ranking (top scores, DHM, HM).
+- **`bmt`**: Top Scores earn rank-based points (up to 250 per Focus Test). Starting in [2026](https://berkeley.mt/archives/bmt-2026/results.pdf), High Distinction (top 4%) earns 188 MCP per Focus Test before time decay. Only the highest award on each test counts. Distinguished HM and Honorable Mention earn no MCP.
 - **`mathcounts`**: numeric ranks + special codes (S, Q, C) treated as tied blocks.
 
 The computed `mcp_rank` column is written back into the CSV.

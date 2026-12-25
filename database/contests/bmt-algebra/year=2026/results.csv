@@ -1,0 +1,454 @@
+student_id,student_name,year,subject,bmt_student_id,team_id,team,school,award,rank,score,mcp_rank
+1723,Gilbert Jiang,2026,Algebra,252D,252,BISV Desert Bobcats,BISV,Top Scores,1,8,1
+229,Alexander Sun,2026,Algebra,025F,025,Texas Alderaan,Austin Math Circle,Top Scores,2,8,2
+1050,Jonathan Yu,2026,Algebra,012D,012,Davidson Academy Phoenix,Davidson Academy,Top Scores,3,8,3
+211,Chenghao Hu,2026,Algebra,327A,327,Random Math Team Red,Random Math,Top Scores,4,8,4
+341,Alex Zhan,2026,Algebra,008B,008,Koala,Koala,Top Scores,5,8,5
+6131,Guiqing Eric Zhang,2026,Algebra,127C,127,Harker Beta,The Harker School,Top Scores,6,8,6
+7835,Aarush T,2026,Algebra,396A,396,Beast Academy,Beast Academy,Top Scores,7,8,7
+5256,Abigail Kim,2026,Algebra,165A,165,VCHS Warriors 2,Valley Christian High School,Top Scores,8,7,8
+396,Elena Ahn Beckman,2026,Algebra,001A,001,Lightning Chargers,DP+,Top Scores,9,7,9
+2143,Max Li,2026,Algebra,132A,132,GMC Ammunition,Gunn Math Circle,Top Scores,10,7,10
+853,Andy Liu,2026,Algebra,008E,008,Koala,Koala,High Distinction (Top 4%),,,21.5
+1054,Jayden Zheng,2026,Algebra,025B,025,Texas Alderaan,Austin Math Circle,High Distinction (Top 4%),,,21.5
+2361,Vincent Huang,2026,Algebra,078A,078,,,High Distinction (Top 4%),,,21.5
+1397,Sylvia Chen,2026,Algebra,123B,123,Harker Omega,The Harker School,High Distinction (Top 4%),,,21.5
+7473,Benjamin Ren,2026,Algebra,152E,152,,,High Distinction (Top 4%),,,21.5
+5819,Minxing Yang,2026,Algebra,155A,155,,,High Distinction (Top 4%),,,21.5
+7485,Anyang Chen,2026,Algebra,155D,155,,,High Distinction (Top 4%),,,21.5
+5808,Saatvik Chauhan,2026,Algebra,185A,185,,,High Distinction (Top 4%),,,21.5
+3082,William Xiao,2026,Algebra,186A,186,,,High Distinction (Top 4%),,,21.5
+7531,Alvin Gao,2026,Algebra,190E,190,,,High Distinction (Top 4%),,,21.5
+385,Ali Zaman,2026,Algebra,191E,191,AlphaStar Sagittarius,AlphaStar Academy,High Distinction (Top 4%),,,21.5
+2500,Mehul Biala,2026,Algebra,252E,252,BISV Desert Bobcats,BISV,High Distinction (Top 4%),,,21.5
+7659,Shulin Lu,2026,Algebra,270C,270,,,High Distinction (Top 4%),,,21.5
+2360,Joey Guo,2026,Algebra,323B,323,,,High Distinction (Top 4%),,,21.5
+6021,Rebecca Luo,2026,Algebra,335D,335,,,High Distinction (Top 4%),,,21.5
+6809,Ethan Wu,2026,Algebra,353C,353,Lynbrook Snow White,Lynbrook High School,High Distinction (Top 4%),,,21.5
+842,Justin Kim,2026,Algebra,353D,353,Lynbrook Snow White,Lynbrook High School,High Distinction (Top 4%),,,21.5
+2508,Ben Oh,2026,Algebra,354B,354,Lynbrook Sleepy,Lynbrook High School,High Distinction (Top 4%),,,21.5
+7090,Ryan Wang,2026,Algebra,354D,354,Lynbrook Sleepy,Lynbrook High School,High Distinction (Top 4%),,,21.5
+389,Keshav Karumbunathan,2026,Algebra,367C,367,Vihaan and his 5 goons,Goon Inc.,High Distinction (Top 4%),,,21.5
+1740,Fiona Liu,2026,Algebra,374C,374,Saratoga 1,Saratoga High School,High Distinction (Top 4%),,,21.5
+38,Andy Lu,2026,Algebra,374E,374,Saratoga 1,Saratoga High School,High Distinction (Top 4%),,,21.5
+7079,Larry Zhao,2026,Algebra,002F,002,,,Distinguished HM (Top 20%),,,75
+7043,Alan Ding,2026,Algebra,006E,006,High Tide Math,High Tide Math,Distinguished HM (Top 20%),,,75
+7295,Robert Wu,2026,Algebra,027D,027,,,Distinguished HM (Top 20%),,,75
+7297,Daniel Yang,2026,Algebra,029E,029,,,Distinguished HM (Top 20%),,,75
+2507,Zhoulei (Charlie) Huang,2026,Algebra,029F,029,,,Distinguished HM (Top 20%),,,75
+3967,Ojasya Machiraju,2026,Algebra,044B,044,,,Distinguished HM (Top 20%),,,75
+7310,Ivan Zhou,2026,Algebra,044C,044,,,Distinguished HM (Top 20%),,,75
+7313,Lachlan Zhou,2026,Algebra,045E,045,,,Distinguished HM (Top 20%),,,75
+1404,Katherine Long,2026,Algebra,065D,065,,,Distinguished HM (Top 20%),,,75
+4099,Vihaan Byahatti,2026,Algebra,076D,076,MVLA,MVLA Math,Distinguished HM (Top 20%),,,75
+7359,Neel Jariwala,2026,Algebra,079E,079,,,Distinguished HM (Top 20%),,,75
+6059,Aariv Aggarwal,2026,Algebra,084A,084,,,Distinguished HM (Top 20%),,,75
+7369,Wonbin Cho,2026,Algebra,084C,084,,,Distinguished HM (Top 20%),,,75
+6896,Brian Guo,2026,Algebra,095A,095,BIF Blue,BIF,Distinguished HM (Top 20%),,,75
+7408,Alex Kong,2026,Algebra,108D,108,,,Distinguished HM (Top 20%),,,75
+238,Shamik Khowala,2026,Algebra,121A,121,Harker Sigma,The Harker School,Distinguished HM (Top 20%),,,75
+2165,Cameron Rampell,2026,Algebra,121C,121,Harker Sigma,The Harker School,Distinguished HM (Top 20%),,,75
+991,Haofang Zhu,2026,Algebra,121D,121,Harker Sigma,The Harker School,Distinguished HM (Top 20%),,,75
+1286,Aarav Mann,2026,Algebra,121F,121,Harker Sigma,The Harker School,Distinguished HM (Top 20%),,,75
+1043,Heather Wang,2026,Algebra,123D,123,Harker Omega,The Harker School,Distinguished HM (Top 20%),,,75
+2372,Rohan Rajaram,2026,Algebra,127A,127,Harker Beta,The Harker School,Distinguished HM (Top 20%),,,75
+7434,Keji Yuan,2026,Algebra,127E,127,Harker Beta,The Harker School,Distinguished HM (Top 20%),,,75
+2198,Aarush Rachakonda,2026,Algebra,132E,132,GMC Ammunition,Gunn Math Circle,Distinguished HM (Top 20%),,,75
+6156,James Dong,2026,Algebra,133E,133,,,Distinguished HM (Top 20%),,,75
+6157,Michael Ma,2026,Algebra,133F,133,,,Distinguished HM (Top 20%),,,75
+3758,Sitar Eswar,2026,Algebra,135E,135,,,Distinguished HM (Top 20%),,,75
+4610,Vikram Tadinada,2026,Algebra,137B,137,,,Distinguished HM (Top 20%),,,75
+7224,Tianwei Chen,2026,Algebra,139B,139,,,Distinguished HM (Top 20%),,,75
+2505,Aaron Cheng,2026,Algebra,146F,146,Bishop’s Kumquats,Bishops Math Club,Distinguished HM (Top 20%),,,75
+6024,Adam Fang,2026,Algebra,147F,147,,,Distinguished HM (Top 20%),,,75
+7481,Oliver Kundel,2026,Algebra,154D,154,,,Distinguished HM (Top 20%),,,75
+1002,Alexander Ruan,2026,Algebra,172E,172,,,Distinguished HM (Top 20%),,,75
+1943,Taran Ajith,2026,Algebra,180C,180,,,Distinguished HM (Top 20%),,,75
+1920,Anish Roy,2026,Algebra,185D,185,,,Distinguished HM (Top 20%),,,75
+5645,Jason Yang,2026,Algebra,186B,186,,,Distinguished HM (Top 20%),,,75
+6123,Paixiao Seeluangsawat,2026,Algebra,187F,187,,,Distinguished HM (Top 20%),,,75
+2355,Sunay Miduthuri,2026,Algebra,189A,189,AlphaStar Triangulum,AlphaStar Academy,Distinguished HM (Top 20%),,,75
+4598,Sameer Mallik,2026,Algebra,190F,190,,,Distinguished HM (Top 20%),,,75
+17,Dylan Wang,2026,Algebra,191B,191,AlphaStar Sagittarius,AlphaStar Academy,Distinguished HM (Top 20%),,,75
+1718,Victoria Huang,2026,Algebra,192E,192,,,Distinguished HM (Top 20%),,,75
+932,Leo Zeng,2026,Algebra,212E,212,,,Distinguished HM (Top 20%),,,75
+7581,Brian Zhang,2026,Algebra,213C,213,,,Distinguished HM (Top 20%),,,75
+7591,Aditya Mukherjee,2026,Algebra,217E,217,,,Distinguished HM (Top 20%),,,75
+5796,Shivsai Sharda,2026,Algebra,226B,226,,,Distinguished HM (Top 20%),,,75
+6029,Hamsini Vegi,2026,Algebra,229C,229,,,Distinguished HM (Top 20%),,,75
+5773,Hank Sun,2026,Algebra,229D,229,,,Distinguished HM (Top 20%),,,75
+7600,Joshua Liu,2026,Algebra,230D,230,,,Distinguished HM (Top 20%),,,75
+1771,Jonathan Yang,2026,Algebra,230E,230,,,Distinguished HM (Top 20%),,,75
+6188,Veer Mahajan,2026,Algebra,242A,242,,,Distinguished HM (Top 20%),,,75
+7615,Caleb Ma,2026,Algebra,242D,242,,,Distinguished HM (Top 20%),,,75
+6086,Kristen Zhou,2026,Algebra,245C,245,,,Distinguished HM (Top 20%),,,75
+2433,Nathan Chen,2026,Algebra,252C,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,75
+6282,Timothy Li,2026,Algebra,252F,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,75
+7641,Grayson Liu,2026,Algebra,258A,258,,,Distinguished HM (Top 20%),,,75
+1826,Chloe So,2026,Algebra,260A,260,,,Distinguished HM (Top 20%),,,75
+5623,Zhengyin Zhu,2026,Algebra,287A,287,Monta Vista Clubs,Monta Vista High School,Distinguished HM (Top 20%),,,75
+5835,Rajit Pandey,2026,Algebra,290B,290,,,Distinguished HM (Top 20%),,,75
+7691,Eli Zhang,2026,Algebra,293C,293,,,Distinguished HM (Top 20%),,,75
+7694,Ojasvee Chaurasia,2026,Algebra,295D,295,,,Distinguished HM (Top 20%),,,75
+7695,Anisha Bhavsar,2026,Algebra,295E,295,,,Distinguished HM (Top 20%),,,75
+1650,Isabella Li,2026,Algebra,307B,307,,,Distinguished HM (Top 20%),,,75
+6206,Keshav Venkatesh,2026,Algebra,307C,307,,,Distinguished HM (Top 20%),,,75
+5860,Richard Zheng,2026,Algebra,310B,310,,,Distinguished HM (Top 20%),,,75
+3125,Alex Shi,2026,Algebra,317E,317,,,Distinguished HM (Top 20%),,,75
+7038,Skanda Mahesh,2026,Algebra,327D,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,75
+6128,Ishaan Mishra,2026,Algebra,328D,328,,,Distinguished HM (Top 20%),,,75
+7743,Karissa Luo,2026,Algebra,336C,336,,,Distinguished HM (Top 20%),,,75
+4387,Smaran Mukkavilli,2026,Algebra,337C,337,,,Distinguished HM (Top 20%),,,75
+1888,Brian Lu,2026,Algebra,350B,350,,,Distinguished HM (Top 20%),,,75
+7760,Wesley Shen,2026,Algebra,351A,351,,,Distinguished HM (Top 20%),,,75
+1342,Tianlin Jessica Liu,2026,Algebra,351B,351,,,Distinguished HM (Top 20%),,,75
+2494,Sophia Fan,2026,Algebra,351E,351,,,Distinguished HM (Top 20%),,,75
+1019,Ishaan Mittal,2026,Algebra,351F,351,,,Distinguished HM (Top 20%),,,75
+838,Jason Bo,2026,Algebra,353A,353,Lynbrook Snow White,Lynbrook High School,Distinguished HM (Top 20%),,,75
+7787,Jack Chen,2026,Algebra,370D,370,,,Distinguished HM (Top 20%),,,75
+1866,Jonathan Li,2026,Algebra,372B,372,,,Distinguished HM (Top 20%),,,75
+7792,Aditya Ashok,2026,Algebra,372E,372,,,Distinguished HM (Top 20%),,,75
+4189,Hao Ding,2026,Algebra,374B,374,Saratoga 1,Saratoga High School,Distinguished HM (Top 20%),,,75
+2410,Ayan Sharma,2026,Algebra,383D,383,,,Distinguished HM (Top 20%),,,75
+822,Charlie Wang,2026,Algebra,384D,384,,,Distinguished HM (Top 20%),,,75
+7814,Danwoo Moon,2026,Algebra,387D,387,,,Distinguished HM (Top 20%),,,75
+6087,Leo Xie,2026,Algebra,390B,390,,,Distinguished HM (Top 20%),,,75
+7840,Xintang Gu,2026,Algebra,400B,400,,,Distinguished HM (Top 20%),,,75
+5798,Seojin Lee,2026,Algebra,408B,408,,,Distinguished HM (Top 20%),,,75
+3824,Dimitri Liveris,2026,Algebra,414D,414,,,Distinguished HM (Top 20%),,,75
+7236,Bryant Zhang,2026,Algebra,001C,001,Lightning Chargers,DP+,Honorable Mention (Top 50%),,,285.5
+7237,Seungyoo Kim-Jung,2026,Algebra,001D,001,Lightning Chargers,DP+,Honorable Mention (Top 50%),,,285.5
+7238,Ava Zhang,2026,Algebra,001F,001,Lightning Chargers,DP+,Honorable Mention (Top 50%),,,285.5
+7239,Arjun Sharma,2026,Algebra,002A,002,,,Honorable Mention (Top 50%),,,285.5
+5620,Luca Busracamwongs,2026,Algebra,002D,002,,,Honorable Mention (Top 50%),,,285.5
+7253,Rohan Daftuar,2026,Algebra,006F,006,High Tide Math,High Tide Math,Honorable Mention (Top 50%),,,285.5
+372,Eric Shu,2026,Algebra,008C,008,Koala,Koala,Honorable Mention (Top 50%),,,285.5
+7263,Andrew Rusu,2026,Algebra,010A,010,,,Honorable Mention (Top 50%),,,285.5
+7264,Lawrence Ye,2026,Algebra,010B,010,,,Honorable Mention (Top 50%),,,285.5
+7267,Advik Prabhu,2026,Algebra,011E,011,,,Honorable Mention (Top 50%),,,285.5
+7268,Jayden Lee,2026,Algebra,012B,012,Davidson Academy Phoenix,Davidson Academy,Honorable Mention (Top 50%),,,285.5
+7283,Leonardo Li-Leyva,2026,Algebra,017B,017,,,Honorable Mention (Top 50%),,,285.5
+7285,Daniel Yan,2026,Algebra,017D,017,,,Honorable Mention (Top 50%),,,285.5
+7287,Alton Zhao,2026,Algebra,017F,017,,,Honorable Mention (Top 50%),,,285.5
+7288,Marcelo Villalta,2026,Algebra,018C,018,,,Honorable Mention (Top 50%),,,285.5
+7292,Carter Feng,2026,Algebra,025D,025,Texas Alderaan,Austin Math Circle,Honorable Mention (Top 50%),,,285.5
+7302,Jairus Buncio,2026,Algebra,033B,033,,,Honorable Mention (Top 50%),,,285.5
+7305,Nicholas Kim,2026,Algebra,037B,037,,,Honorable Mention (Top 50%),,,285.5
+6247,Akhil Vuyyuru,2026,Algebra,037C,037,,,Honorable Mention (Top 50%),,,285.5
+7308,Ruhan Lee,2026,Algebra,037F,037,,,Honorable Mention (Top 50%),,,285.5
+3591,Nathaniel Lee,2026,Algebra,042C,042,,,Honorable Mention (Top 50%),,,285.5
+5845,Anika Sharma,2026,Algebra,042E,042,,,Honorable Mention (Top 50%),,,285.5
+3634,Bryant Hu,2026,Algebra,044A,044,,,Honorable Mention (Top 50%),,,285.5
+6027,Yuze Zheng,2026,Algebra,044D,044,,,Honorable Mention (Top 50%),,,285.5
+7311,Joshua Zheng,2026,Algebra,045A,045,,,Honorable Mention (Top 50%),,,285.5
+6146,Dylan Raman,2026,Algebra,045F,045,,,Honorable Mention (Top 50%),,,285.5
+7314,Kanav Gupta,2026,Algebra,046C,046,,,Honorable Mention (Top 50%),,,285.5
+7315,Yuanyuan Jia,2026,Algebra,046D,046,,,Honorable Mention (Top 50%),,,285.5
+6151,Leia Lin,2026,Algebra,047A,047,,,Honorable Mention (Top 50%),,,285.5
+2409,Oscar Varodayan,2026,Algebra,047B,047,,,Honorable Mention (Top 50%),,,285.5
+3085,Anthony Zhou,2026,Algebra,047D,047,,,Honorable Mention (Top 50%),,,285.5
+6150,Fan Jin,2026,Algebra,047F,047,,,Honorable Mention (Top 50%),,,285.5
+5821,Steven Yang,2026,Algebra,048C,048,,,Honorable Mention (Top 50%),,,285.5
+6205,Zhendi Cao,2026,Algebra,048D,048,,,Honorable Mention (Top 50%),,,285.5
+7322,Jaehyung Jung,2026,Algebra,049F,049,,,Honorable Mention (Top 50%),,,285.5
+7325,Dylan Lee,2026,Algebra,050F,050,,,Honorable Mention (Top 50%),,,285.5
+6048,Inhoo Chang,2026,Algebra,051A,051,,,Honorable Mention (Top 50%),,,285.5
+6772,Albert Xu,2026,Algebra,051B,051,,,Honorable Mention (Top 50%),,,285.5
+7326,John Liu,2026,Algebra,051D,051,,,Honorable Mention (Top 50%),,,285.5
+7327,Ethan Zhang,2026,Algebra,051F,051,,,Honorable Mention (Top 50%),,,285.5
+7332,Ming Ying,2026,Algebra,058A,058,,,Honorable Mention (Top 50%),,,285.5
+5889,Ivan Habib,2026,Algebra,058B,058,,,Honorable Mention (Top 50%),,,285.5
+5888,Avyank Vanamali,2026,Algebra,058C,058,,,Honorable Mention (Top 50%),,,285.5
+5350,Avery Liang,2026,Algebra,065C,065,,,Honorable Mention (Top 50%),,,285.5
+5613,Xinyue Liu,2026,Algebra,065F,065,,,Honorable Mention (Top 50%),,,285.5
+6072,Cailyn Fang,2026,Algebra,066A,066,,,Honorable Mention (Top 50%),,,285.5
+7337,Liba Khan,2026,Algebra,066E,066,,,Honorable Mention (Top 50%),,,285.5
+7340,Rohan Chittum,2026,Algebra,071C,071,,,Honorable Mention (Top 50%),,,285.5
+7341,Logan McCarthy,2026,Algebra,071D,071,,,Honorable Mention (Top 50%),,,285.5
+7342,Abraham Alex,2026,Algebra,071F,071,,,Honorable Mention (Top 50%),,,285.5
+5801,Avi Malhotra,2026,Algebra,074C,074,,,Honorable Mention (Top 50%),,,285.5
+3844,Mihika Bobbarjung,2026,Algebra,075A,075,,,Honorable Mention (Top 50%),,,285.5
+6281,Kevin Zhang,2026,Algebra,075B,075,,,Honorable Mention (Top 50%),,,285.5
+6115,Julian Chaw,2026,Algebra,075F,075,,,Honorable Mention (Top 50%),,,285.5
+7348,Lillian Yu,2026,Algebra,076A,076,MVLA,MVLA Math,Honorable Mention (Top 50%),,,285.5
+5968,Yash Shekhawat,2026,Algebra,078B,078,,,Honorable Mention (Top 50%),,,285.5
+5846,Jiayuan Fu,2026,Algebra,078C,078,,,Honorable Mention (Top 50%),,,285.5
+3166,Lucas Chen,2026,Algebra,078D,078,,,Honorable Mention (Top 50%),,,285.5
+5847,Angie Li,2026,Algebra,078E,078,,,Honorable Mention (Top 50%),,,285.5
+4303,Aarna Agrawal,2026,Algebra,081A,081,,,Honorable Mention (Top 50%),,,285.5
+7362,Ridhim Bansal,2026,Algebra,081B,081,,,Honorable Mention (Top 50%),,,285.5
+6179,Aarav Gupta,2026,Algebra,081D,081,,,Honorable Mention (Top 50%),,,285.5
+7363,Venkat Sainathan Javvadi,2026,Algebra,081F,081,,,Honorable Mention (Top 50%),,,285.5
+7366,Abhiram Ayinala,2026,Algebra,082E,082,,,Honorable Mention (Top 50%),,,285.5
+7368,Aarav Agarwal,2026,Algebra,084B,084,,,Honorable Mention (Top 50%),,,285.5
+4145,Saketh Elumalai,2026,Algebra,084F,084,,,Honorable Mention (Top 50%),,,285.5
+5659,Max Zhang,2026,Algebra,086B,086,,,Honorable Mention (Top 50%),,,285.5
+6864,Jessica Cao,2026,Algebra,086D,086,,,Honorable Mention (Top 50%),,,285.5
+3770,Tanvi Nasika,2026,Algebra,086E,086,,,Honorable Mention (Top 50%),,,285.5
+7373,Ridhiman Patwari,2026,Algebra,088A,088,,,Honorable Mention (Top 50%),,,285.5
+7374,Matthew Wang,2026,Algebra,088C,088,,,Honorable Mention (Top 50%),,,285.5
+7375,Isaac Chen,2026,Algebra,088D,088,,,Honorable Mention (Top 50%),,,285.5
+6015,Alvin Yu,2026,Algebra,089A,089,,,Honorable Mention (Top 50%),,,285.5
+6064,Xiaoxing Zhou,2026,Algebra,089D,089,,,Honorable Mention (Top 50%),,,285.5
+7376,Akshun Chinara,2026,Algebra,089E,089,,,Honorable Mention (Top 50%),,,285.5
+7377,Gabriel Liu,2026,Algebra,089F,089,,,Honorable Mention (Top 50%),,,285.5
+5807,Brian Su,2026,Algebra,101E,101,,,Honorable Mention (Top 50%),,,285.5
+7403,Jack McWilliams,2026,Algebra,103D,103,,,Honorable Mention (Top 50%),,,285.5
+7409,Mark Kao,2026,Algebra,108E,108,,,Honorable Mention (Top 50%),,,285.5
+6032,Melissa Yu,2026,Algebra,108F,108,,,Honorable Mention (Top 50%),,,285.5
+7410,Cathy Yin,2026,Algebra,109A,109,,,Honorable Mention (Top 50%),,,285.5
+7411,Harris Yu,2026,Algebra,109C,109,,,Honorable Mention (Top 50%),,,285.5
+7414,Shailen Bhatia,2026,Algebra,112D,112,,,Honorable Mention (Top 50%),,,285.5
+7416,Siddhaarth Balamurugan,2026,Algebra,113B,113,,,Honorable Mention (Top 50%),,,285.5
+3914,Arjun Kenthapadi,2026,Algebra,115F,115,,,Honorable Mention (Top 50%),,,285.5
+7418,Sahanya Pallikonda,2026,Algebra,117A,117,,,Honorable Mention (Top 50%),,,285.5
+7420,Daniel Yu,2026,Algebra,122A,122,,,Honorable Mention (Top 50%),,,285.5
+7421,Mark Govorkov,2026,Algebra,122B,122,,,Honorable Mention (Top 50%),,,285.5
+6130,Helena Liang,2026,Algebra,123A,123,Harker Omega,The Harker School,Honorable Mention (Top 50%),,,285.5
+6224,Ryan Santosh,2026,Algebra,124C,124,Harker Epsilon,The Harker School,Honorable Mention (Top 50%),,,285.5
+6133,William Jiang,2026,Algebra,124E,124,Harker Epsilon,The Harker School,Honorable Mention (Top 50%),,,285.5
+7425,Jonny Tang,2026,Algebra,125A,125,,,Honorable Mention (Top 50%),,,285.5
+7426,Taddy Fujimura,2026,Algebra,125C,125,,,Honorable Mention (Top 50%),,,285.5
+7438,Laura Zhang,2026,Algebra,128E,128,,,Honorable Mention (Top 50%),,,285.5
+6067,Avi Agarwal,2026,Algebra,130A,130,,,Honorable Mention (Top 50%),,,285.5
+6135,Adit Gupta,2026,Algebra,130B,130,,,Honorable Mention (Top 50%),,,285.5
+7442,Sanaathan Gargeshwari,2026,Algebra,130C,130,,,Honorable Mention (Top 50%),,,285.5
+6050,Leonardo Nguyen,2026,Algebra,131B,131,,,Honorable Mention (Top 50%),,,285.5
+2170,Sean Gao,2026,Algebra,132F,132,GMC Ammunition,Gunn Math Circle,Honorable Mention (Top 50%),,,285.5
+2422,Daniel Luo,2026,Algebra,133D,133,,,Honorable Mention (Top 50%),,,285.5
+7445,Daniel Pesic,2026,Algebra,135D,135,,,Honorable Mention (Top 50%),,,285.5
+7446,Varenya Kale,2026,Algebra,135F,135,,,Honorable Mention (Top 50%),,,285.5
+7455,Owen Luo,2026,Algebra,141B,141,,,Honorable Mention (Top 50%),,,285.5
+3114,Thomas Ludlam,2026,Algebra,141D,141,,,Honorable Mention (Top 50%),,,285.5
+7459,Jasper Cao,2026,Algebra,143E,143,,,Honorable Mention (Top 50%),,,285.5
+7462,Jonathan Huang,2026,Algebra,147B,147,,,Honorable Mention (Top 50%),,,285.5
+7463,Lucas Bejar,2026,Algebra,147C,147,,,Honorable Mention (Top 50%),,,285.5
+7464,Claire Li,2026,Algebra,147D,147,,,Honorable Mention (Top 50%),,,285.5
+7465,Tracie Liu,2026,Algebra,147E,147,,,Honorable Mention (Top 50%),,,285.5
+5823,Aaron Guan,2026,Algebra,151B,151,,,Honorable Mention (Top 50%),,,285.5
+5834,Asher Luo,2026,Algebra,152A,152,,,Honorable Mention (Top 50%),,,285.5
+7472,Yixin Xu,2026,Algebra,152D,152,,,Honorable Mention (Top 50%),,,285.5
+7474,Daniel Zhu,2026,Algebra,152F,152,,,Honorable Mention (Top 50%),,,285.5
+7479,Larry Deng,2026,Algebra,154B,154,,,Honorable Mention (Top 50%),,,285.5
+6207,Aarushi Srivastava,2026,Algebra,158C,158,,,Honorable Mention (Top 50%),,,285.5
+1757,Nikita Das,2026,Algebra,158E,158,,,Honorable Mention (Top 50%),,,285.5
+7493,akshaya Kalyanam,2026,Algebra,160E,160,,,Honorable Mention (Top 50%),,,285.5
+6249,Roger Huynh,2026,Algebra,161D,161,,,Honorable Mention (Top 50%),,,285.5
+6240,Muhammad Sheriff,2026,Algebra,161F,161,,,Honorable Mention (Top 50%),,,285.5
+2657,Ethan Mui,2026,Algebra,164A,164,,,Honorable Mention (Top 50%),,,285.5
+5799,Jackson Lei,2026,Algebra,164E,164,,,Honorable Mention (Top 50%),,,285.5
+7502,Andy Ping,2026,Algebra,166D,166,,,Honorable Mention (Top 50%),,,285.5
+7508,Joyce Xie,2026,Algebra,168B,168,,,Honorable Mention (Top 50%),,,285.5
+7514,Zerui Fang,2026,Algebra,172C,172,,,Honorable Mention (Top 50%),,,285.5
+7520,Ishaan Garg,2026,Algebra,179E,179,,,Honorable Mention (Top 50%),,,285.5
+6134,Daniel Liao,2026,Algebra,180E,180,,,Honorable Mention (Top 50%),,,285.5
+6136,Vachan Bhogi,2026,Algebra,180F,180,,,Honorable Mention (Top 50%),,,285.5
+4247,Shravan Sundar,2026,Algebra,181A,181,,,Honorable Mention (Top 50%),,,285.5
+6137,Andrew Sun,2026,Algebra,182B,182,,,Honorable Mention (Top 50%),,,285.5
+4185,Alex Wen,2026,Algebra,182C,182,,,Honorable Mention (Top 50%),,,285.5
+7524,Samiha Das,2026,Algebra,185C,185,,,Honorable Mention (Top 50%),,,285.5
+1719,Lusen Yao,2026,Algebra,186E,186,,,Honorable Mention (Top 50%),,,285.5
+1794,Atticus Lin,2026,Algebra,186F,186,,,Honorable Mention (Top 50%),,,285.5
+7525,Eli Lee,2026,Algebra,187A,187,,,Honorable Mention (Top 50%),,,285.5
+4543,Rosie Pan,2026,Algebra,187C,187,,,Honorable Mention (Top 50%),,,285.5
+6068,Anaye Agrawal,2026,Algebra,188D,188,AlphaStar Milky Way,AlphaStar Academy,Honorable Mention (Top 50%),,,285.5
+2496,Angela Chen,2026,Algebra,190A,190,,,Honorable Mention (Top 50%),,,285.5
+6039,Brian Lai,2026,Algebra,190C,190,,,Honorable Mention (Top 50%),,,285.5
+4170,Kevin Tan,2026,Algebra,191C,191,AlphaStar Sagittarius,AlphaStar Academy,Honorable Mention (Top 50%),,,285.5
+6108,Caroline Yuan,2026,Algebra,192A,192,,,Honorable Mention (Top 50%),,,285.5
+5657,Emily Qian,2026,Algebra,197A,197,,,Honorable Mention (Top 50%),,,285.5
+7549,Sejal Agarwal,2026,Algebra,197F,197,,,Honorable Mention (Top 50%),,,285.5
+5824,Fred Huang,2026,Algebra,199C,199,,,Honorable Mention (Top 50%),,,285.5
+2498,Bokai Yan,2026,Algebra,199D,199,,,Honorable Mention (Top 50%),,,285.5
+6876,Katherine Ying,2026,Algebra,199F,199,,,Honorable Mention (Top 50%),,,285.5
+7013,Shane Lee,2026,Algebra,202D,202,,,Honorable Mention (Top 50%),,,285.5
+7564,John-Paul Hoang,2026,Algebra,203A,203,,,Honorable Mention (Top 50%),,,285.5
+5855,Chris She,2026,Algebra,203E,203,,,Honorable Mention (Top 50%),,,285.5
+5994,Hudson Rondonuwu,2026,Algebra,203F,203,,,Honorable Mention (Top 50%),,,285.5
+1037,Evan Li,2026,Algebra,205B,205,,,Honorable Mention (Top 50%),,,285.5
+5749,Angela Wang,2026,Algebra,205C,205,,,Honorable Mention (Top 50%),,,285.5
+7571,Ce Zhang,2026,Algebra,205E,205,,,Honorable Mention (Top 50%),,,285.5
+7572,Jerry Zhang,2026,Algebra,205F,205,,,Honorable Mention (Top 50%),,,285.5
+5953,Niral Poongovan,2026,Algebra,208A,208,,,Honorable Mention (Top 50%),,,285.5
+7061,Aniruddh Venkatesh,2026,Algebra,208C,208,,,Honorable Mention (Top 50%),,,285.5
+5952,Arin Silva,2026,Algebra,208D,208,,,Honorable Mention (Top 50%),,,285.5
+3673,Pranay Bokde,2026,Algebra,208F,208,,,Honorable Mention (Top 50%),,,285.5
+6037,Anlong Liu,2026,Algebra,212B,212,,,Honorable Mention (Top 50%),,,285.5
+7580,Arit Kumar,2026,Algebra,212D,212,,,Honorable Mention (Top 50%),,,285.5
+6144,Shujun Han,2026,Algebra,212F,212,,,Honorable Mention (Top 50%),,,285.5
+1716,Elaine Gu,2026,Algebra,213A,213,,,Honorable Mention (Top 50%),,,285.5
+1900,Claire Zhao,2026,Algebra,213B,213,,,Honorable Mention (Top 50%),,,285.5
+5901,Ritam Adhikari,2026,Algebra,213D,213,,,Honorable Mention (Top 50%),,,285.5
+7582,Akshata Satheesh Kumar,2026,Algebra,214A,214,,,Honorable Mention (Top 50%),,,285.5
+7583,Vihaan Siramdas,2026,Algebra,214C,214,,,Honorable Mention (Top 50%),,,285.5
+7584,Aarav Agarwal,2026,Algebra,214D,214,,,Honorable Mention (Top 50%),,,285.5
+7588,Vikram Mukherjee,2026,Algebra,217B,217,,,Honorable Mention (Top 50%),,,285.5
+7589,Aaditya Amin,2026,Algebra,217C,217,,,Honorable Mention (Top 50%),,,285.5
+7590,Prahlad Garigipati,2026,Algebra,217D,217,,,Honorable Mention (Top 50%),,,285.5
+7592,Varchasv Garg,2026,Algebra,217F,217,,,Honorable Mention (Top 50%),,,285.5
+6096,Alexander Yoon,2026,Algebra,221B,221,,,Honorable Mention (Top 50%),,,285.5
+7594,Jacob Yoon,2026,Algebra,221C,221,,,Honorable Mention (Top 50%),,,285.5
+4282,Ethan Bao,2026,Algebra,222A,222,,,Honorable Mention (Top 50%),,,285.5
+5594,Anandita Mukherjee,2026,Algebra,222C,222,,,Honorable Mention (Top 50%),,,285.5
+7597,Shriyan Veldandi,2026,Algebra,225C,225,,,Honorable Mention (Top 50%),,,285.5
+4122,Rishabh Karthik,2026,Algebra,227A,227,,,Honorable Mention (Top 50%),,,285.5
+6028,Janet Guan,2026,Algebra,229F,229,,,Honorable Mention (Top 50%),,,285.5
+7601,Matthew Wang,2026,Algebra,230F,230,,,Honorable Mention (Top 50%),,,285.5
+7602,Ryan Zhou,2026,Algebra,231C,231,,,Honorable Mention (Top 50%),,,285.5
+7603,Anokhii Vernekar,2026,Algebra,231D,231,,,Honorable Mention (Top 50%),,,285.5
+7604,Yash Karlekar,2026,Algebra,231F,231,,,Honorable Mention (Top 50%),,,285.5
+7606,Sathvik Vedula,2026,Algebra,235D,235,,,Honorable Mention (Top 50%),,,285.5
+6074,Tymon Tao,2026,Algebra,238A,238,,,Honorable Mention (Top 50%),,,285.5
+5800,Minwei Chen,2026,Algebra,238C,238,,,Honorable Mention (Top 50%),,,285.5
+7610,Andrew Lau,2026,Algebra,238D,238,,,Honorable Mention (Top 50%),,,285.5
+7612,Marcus Li,2026,Algebra,239B,239,,,Honorable Mention (Top 50%),,,285.5
+6036,Tate Nomura,2026,Algebra,241A,241,,,Honorable Mention (Top 50%),,,285.5
+5947,Michael Hou,2026,Algebra,241B,241,,,Honorable Mention (Top 50%),,,285.5
+7614,Ashish Swaminathan,2026,Algebra,242C,242,,,Honorable Mention (Top 50%),,,285.5
+7617,Kien Dang,2026,Algebra,243D,243,,,Honorable Mention (Top 50%),,,285.5
+7618,Dhruv Katti,2026,Algebra,244B,244,,,Honorable Mention (Top 50%),,,285.5
+5896,Nikhil Tharakan,2026,Algebra,245A,245,,,Honorable Mention (Top 50%),,,285.5
+7621,Aarnav Bhati,2026,Algebra,245B,245,,,Honorable Mention (Top 50%),,,285.5
+6182,Vunal Jinasundera,2026,Algebra,246D,246,,,Honorable Mention (Top 50%),,,285.5
+7625,Aradhana Arivoli,2026,Algebra,247C,247,,,Honorable Mention (Top 50%),,,285.5
+7628,Erin Kim,2026,Algebra,251D,251,,,Honorable Mention (Top 50%),,,285.5
+7629,Bourne Zhou,2026,Algebra,251E,251,,,Honorable Mention (Top 50%),,,285.5
+6221,Melody Song,2026,Algebra,251F,251,,,Honorable Mention (Top 50%),,,285.5
+5848,Raymond Li,2026,Algebra,254F,254,,,Honorable Mention (Top 50%),,,285.5
+5850,Jacob Liu,2026,Algebra,255F,255,,,Honorable Mention (Top 50%),,,285.5
+7639,Lang Feng,2026,Algebra,256D,256,,,Honorable Mention (Top 50%),,,285.5
+7646,Yankai Wang,2026,Algebra,259D,259,,,Honorable Mention (Top 50%),,,285.5
+7647,Matthew Wang,2026,Algebra,259E,259,,,Honorable Mention (Top 50%),,,285.5
+6141,William Mao,2026,Algebra,260E,260,,,Honorable Mention (Top 50%),,,285.5
+6100,Dennis Yang,2026,Algebra,261B,261,,,Honorable Mention (Top 50%),,,285.5
+7649,Brian Qian,2026,Algebra,261C,261,,,Honorable Mention (Top 50%),,,285.5
+6098,Gavin Wang,2026,Algebra,261F,261,,,Honorable Mention (Top 50%),,,285.5
+3681,Elliot Seo,2026,Algebra,268F,268,,,Honorable Mention (Top 50%),,,285.5
+5816,Chaehwan Lee,2026,Algebra,269C,269,,,Honorable Mention (Top 50%),,,285.5
+7660,Harshateja Varkali,2026,Algebra,270D,270,,,Honorable Mention (Top 50%),,,285.5
+7672,Michael Chen,2026,Algebra,283C,283,,,Honorable Mention (Top 50%),,,285.5
+7673,Xiao Wen,2026,Algebra,283D,283,,,Honorable Mention (Top 50%),,,285.5
+7675,Jason Wong,2026,Algebra,285A,285,,,Honorable Mention (Top 50%),,,285.5
+7676,Vincent Tan,2026,Algebra,285B,285,,,Honorable Mention (Top 50%),,,285.5
+7677,Gary Zhang,2026,Algebra,285C,285,,,Honorable Mention (Top 50%),,,285.5
+6232,Brandon Zhu,2026,Algebra,285E,285,,,Honorable Mention (Top 50%),,,285.5
+7679,Ishanvi Saraogi,2026,Algebra,286C,286,,,Honorable Mention (Top 50%),,,285.5
+6038,Calvin Strohmann,2026,Algebra,287D,287,Monta Vista Clubs,Monta Vista High School,Honorable Mention (Top 50%),,,285.5
+6052,Akshatha Arunkumar,2026,Algebra,287F,287,Monta Vista Clubs,Monta Vista High School,Honorable Mention (Top 50%),,,285.5
+5999,Arjun Rayankula,2026,Algebra,288B,288,,,Honorable Mention (Top 50%),,,285.5
+7682,Aryaman Verma,2026,Algebra,289A,289,,,Honorable Mention (Top 50%),,,285.5
+6109,Shawn Zeng,2026,Algebra,289B,289,,,Honorable Mention (Top 50%),,,285.5
+7685,Yutong Chen,2026,Algebra,290D,290,,,Honorable Mention (Top 50%),,,285.5
+7686,Wyatt Tsang,2026,Algebra,291A,291,,,Honorable Mention (Top 50%),,,285.5
+5406,Tony Wang,2026,Algebra,292E,292,,,Honorable Mention (Top 50%),,,285.5
+6238,Aditya Hariharan,2026,Algebra,299A,299,,,Honorable Mention (Top 50%),,,285.5
+7701,Ujaan Sanyal,2026,Algebra,299D,299,,,Honorable Mention (Top 50%),,,285.5
+6149,Sabina Erkbol,2026,Algebra,301D,301,,,Honorable Mention (Top 50%),,,285.5
+5804,James Hang,2026,Algebra,306D,306,,,Honorable Mention (Top 50%),,,285.5
+7711,Vishnu Anand,2026,Algebra,306E,306,,,Honorable Mention (Top 50%),,,285.5
+2630,Connor Kong,2026,Algebra,308A,308,,,Honorable Mention (Top 50%),,,285.5
+4350,Victor Wei,2026,Algebra,310A,310,,,Honorable Mention (Top 50%),,,285.5
+6887,Anwen Li,2026,Algebra,310C,310,,,Honorable Mention (Top 50%),,,285.5
+13,Michael Zhao,2026,Algebra,310D,310,,,Honorable Mention (Top 50%),,,285.5
+2649,Zukhil Subramanian,2026,Algebra,312A,312,,,Honorable Mention (Top 50%),,,285.5
+7712,Artemiy Rumyantsev,2026,Algebra,312C,312,,,Honorable Mention (Top 50%),,,285.5
+7713,Hanyu Song,2026,Algebra,312E,312,,,Honorable Mention (Top 50%),,,285.5
+7714,Chenyi Fu,2026,Algebra,313D,313,,,Honorable Mention (Top 50%),,,285.5
+5946,Paul Sopin,2026,Algebra,314E,314,,,Honorable Mention (Top 50%),,,285.5
+7716,Aariv Dhanuka,2026,Algebra,316B,316,,,Honorable Mention (Top 50%),,,285.5
+7719,charvi praveen bhimaneni,2026,Algebra,319B,319,,,Honorable Mention (Top 50%),,,285.5
+7720,Aadyashri Banerjee,2026,Algebra,319D,319,,,Honorable Mention (Top 50%),,,285.5
+7721,Aarav Sai Saravanan,2026,Algebra,322C,322,,,Honorable Mention (Top 50%),,,285.5
+7722,Carolyn Au,2026,Algebra,323A,323,,,Honorable Mention (Top 50%),,,285.5
+7723,Alex Yang,2026,Algebra,323C,323,,,Honorable Mention (Top 50%),,,285.5
+6042,Nandan Surabhi,2026,Algebra,327E,327,Random Math Team Red,Random Math,Honorable Mention (Top 50%),,,285.5
+5886,Raghav Joshi,2026,Algebra,327F,327,Random Math Team Red,Random Math,Honorable Mention (Top 50%),,,285.5
+7727,Abhinav Srinivas,2026,Algebra,328A,328,,,Honorable Mention (Top 50%),,,285.5
+7728,Gunveer Shergill,2026,Algebra,328B,328,,,Honorable Mention (Top 50%),,,285.5
+4424,Krish Kabra,2026,Algebra,328C,328,,,Honorable Mention (Top 50%),,,285.5
+7016,Eric Wang,2026,Algebra,330A,330,,,Honorable Mention (Top 50%),,,285.5
+436,Anthony Wang,2026,Algebra,330B,330,,,Honorable Mention (Top 50%),,,285.5
+6191,Victor Pan,2026,Algebra,330D,330,,,Honorable Mention (Top 50%),,,285.5
+7737,Ethan Nguyen,2026,Algebra,330E,330,,,Honorable Mention (Top 50%),,,285.5
+7063,Brian Liu,2026,Algebra,332D,332,,,Honorable Mention (Top 50%),,,285.5
+7739,Dylan Vora,2026,Algebra,334C,334,,,Honorable Mention (Top 50%),,,285.5
+1833,Dylan Kim,2026,Algebra,336A,336,,,Honorable Mention (Top 50%),,,285.5
+7744,Sophia Hua,2026,Algebra,336D,336,,,Honorable Mention (Top 50%),,,285.5
+7745,Harshita Singh,2026,Algebra,337A,337,,,Honorable Mention (Top 50%),,,285.5
+7747,Junpeng Zhao,2026,Algebra,337E,337,,,Honorable Mention (Top 50%),,,285.5
+7748,Samuel Koslover,2026,Algebra,337F,337,,,Honorable Mention (Top 50%),,,285.5
+2352,Jayden Gong,2026,Algebra,340C,340,,,Honorable Mention (Top 50%),,,285.5
+2363,Dash Keffer,2026,Algebra,340D,340,,,Honorable Mention (Top 50%),,,285.5
+6248,Ethan Sun,2026,Algebra,340E,340,,,Honorable Mention (Top 50%),,,285.5
+5921,Sebastian Hong,2026,Algebra,341B,341,,,Honorable Mention (Top 50%),,,285.5
+7756,Joseph Huerta,2026,Algebra,343F,343,,,Honorable Mention (Top 50%),,,285.5
+3606,Anshul Dandekar,2026,Algebra,347B,347,,,Honorable Mention (Top 50%),,,285.5
+6076,Aiden Zeng,2026,Algebra,347E,347,,,Honorable Mention (Top 50%),,,285.5
+2418,Alice Wang,2026,Algebra,347F,347,,,Honorable Mention (Top 50%),,,285.5
+6162,Jasmine Lien,2026,Algebra,350A,350,,,Honorable Mention (Top 50%),,,285.5
+6163,Yutong Qiu,2026,Algebra,350C,350,,,Honorable Mention (Top 50%),,,285.5
+1724,Catherine Jian,2026,Algebra,351C,351,,,Honorable Mention (Top 50%),,,285.5
+6158,Evan Gai,2026,Algebra,352D,352,Lynbrook Doc,Lynbrook High School,Honorable Mention (Top 50%),,,285.5
+6122,William Tao,2026,Algebra,353B,353,Lynbrook Snow White,Lynbrook High School,Honorable Mention (Top 50%),,,285.5
+4277,Arthur Chang,2026,Algebra,353F,353,Lynbrook Snow White,Lynbrook High School,Honorable Mention (Top 50%),,,285.5
+1742,NitinReddy Vaka,2026,Algebra,354A,354,Lynbrook Sleepy,Lynbrook High School,Honorable Mention (Top 50%),,,285.5
+1798,Abhigyan Singh,2026,Algebra,354F,354,Lynbrook Sleepy,Lynbrook High School,Honorable Mention (Top 50%),,,285.5
+7763,David Jin,2026,Algebra,355A,355,,,Honorable Mention (Top 50%),,,285.5
+7765,Ryan Kim,2026,Algebra,355E,355,,,Honorable Mention (Top 50%),,,285.5
+7767,Evan Xiang,2026,Algebra,356B,356,,,Honorable Mention (Top 50%),,,285.5
+3815,Anna Chen,2026,Algebra,356C,356,,,Honorable Mention (Top 50%),,,285.5
+4319,Derek Hu,2026,Algebra,357A,357,,,Honorable Mention (Top 50%),,,285.5
+7768,Hanson Li,2026,Algebra,357B,357,,,Honorable Mention (Top 50%),,,285.5
+7770,Robert Yang,2026,Algebra,357D,357,,,Honorable Mention (Top 50%),,,285.5
+6082,Sparsh Gupta,2026,Algebra,358A,358,,,Honorable Mention (Top 50%),,,285.5
+6085,Anish Muralikrishnan,2026,Algebra,358E,358,,,Honorable Mention (Top 50%),,,285.5
+2988,Aarav Ashwani,2026,Algebra,359A,359,,,Honorable Mention (Top 50%),,,285.5
+7774,Arya Dua,2026,Algebra,361B,361,,,Honorable Mention (Top 50%),,,285.5
+7775,Noah Muzuri,2026,Algebra,362C,362,,,Honorable Mention (Top 50%),,,285.5
+7776,Arhaan Dua,2026,Algebra,362D,362,,,Honorable Mention (Top 50%),,,285.5
+7777,Reyansh Patil,2026,Algebra,362E,362,,,Honorable Mention (Top 50%),,,285.5
+7784,Alan Yu,2026,Algebra,368A,368,,,Honorable Mention (Top 50%),,,285.5
+1967,Allinah Zhan,2026,Algebra,368B,368,,,Honorable Mention (Top 50%),,,285.5
+6233,Dylan Shao,2026,Algebra,368D,368,,,Honorable Mention (Top 50%),,,285.5
+2444,Kevin Lu,2026,Algebra,368F,368,,,Honorable Mention (Top 50%),,,285.5
+4225,Dhruv Gourineni,2026,Algebra,369D,369,,,Honorable Mention (Top 50%),,,285.5
+7785,Marcus Fang,2026,Algebra,369F,369,,,Honorable Mention (Top 50%),,,285.5
+7786,Samuel Wondimagegn,2026,Algebra,370B,370,,,Honorable Mention (Top 50%),,,285.5
+6905,Yuenjen Li,2026,Algebra,372A,372,,,Honorable Mention (Top 50%),,,285.5
+7793,Ravpreet Ahuja,2026,Algebra,373C,373,,,Honorable Mention (Top 50%),,,285.5
+3782,Boyan Han,2026,Algebra,374A,374,Saratoga 1,Saratoga High School,Honorable Mention (Top 50%),,,285.5
+7062,Yuenching Shao,2026,Algebra,374F,374,Saratoga 1,Saratoga High School,Honorable Mention (Top 50%),,,285.5
+6923,Aditya Pokhriyal,2026,Algebra,375A,375,,,Honorable Mention (Top 50%),,,285.5
+5431,Myren Fu,2026,Algebra,376A,376,,,Honorable Mention (Top 50%),,,285.5
+6143,Praneet Udgata,2026,Algebra,376D,376,,,Honorable Mention (Top 50%),,,285.5
+7801,Jason Du,2026,Algebra,381D,381,,,Honorable Mention (Top 50%),,,285.5
+7802,Hartej Bewli,2026,Algebra,381F,381,,,Honorable Mention (Top 50%),,,285.5
+261,Dalbert Wu,2026,Algebra,383B,383,,,Honorable Mention (Top 50%),,,285.5
+7803,Jiayu Zhang,2026,Algebra,383E,383,,,Honorable Mention (Top 50%),,,285.5
+2443,Seojin Kim,2026,Algebra,383F,383,,,Honorable Mention (Top 50%),,,285.5
+7804,Evan Wang,2026,Algebra,384A,384,,,Honorable Mention (Top 50%),,,285.5
+7805,Ryan Li,2026,Algebra,384B,384,,,Honorable Mention (Top 50%),,,285.5
+5932,Yiting Xu,2026,Algebra,387A,387,,,Honorable Mention (Top 50%),,,285.5
+4315,Brandon Chiu,2026,Algebra,387C,387,,,Honorable Mention (Top 50%),,,285.5
+2645,Michael Jian,2026,Algebra,387E,387,,,Honorable Mention (Top 50%),,,285.5
+7815,Steve Zhao,2026,Algebra,388A,388,,,Honorable Mention (Top 50%),,,285.5
+7816,yu zongyou,2026,Algebra,388C,388,,,Honorable Mention (Top 50%),,,285.5
+6088,Mrinal Agarwal,2026,Algebra,389C,389,,,Honorable Mention (Top 50%),,,285.5
+5805,Evan Jiang,2026,Algebra,389D,389,,,Honorable Mention (Top 50%),,,285.5
+7820,Bradley Zhong,2026,Algebra,390A,390,,,Honorable Mention (Top 50%),,,285.5
+7821,Edward Liang,2026,Algebra,390C,390,,,Honorable Mention (Top 50%),,,285.5
+4681,Arhan Saha,2026,Algebra,390F,390,,,Honorable Mention (Top 50%),,,285.5
+7824,Nico Xiao,2026,Algebra,391E,391,,,Honorable Mention (Top 50%),,,285.5
+7826,Kai Mosavat,2026,Algebra,393D,393,,,Honorable Mention (Top 50%),,,285.5
+7836,Yuki Tanaka,2026,Algebra,397B,397,,,Honorable Mention (Top 50%),,,285.5
+7842,Zhaolu Liu,2026,Algebra,400D,400,,,Honorable Mention (Top 50%),,,285.5
+2425,Vedanth Chakravarthi,2026,Algebra,400F,400,,,Honorable Mention (Top 50%),,,285.5
+7844,Hanna Soderberg,2026,Algebra,402F,402,,,Honorable Mention (Top 50%),,,285.5
+7845,Rajveer Dharkar,2026,Algebra,403A,403,,,Honorable Mention (Top 50%),,,285.5
+5792,Haani Khurshid,2026,Algebra,414A,414,,,Honorable Mention (Top 50%),,,285.5
+7854,Rohit Dash,2026,Algebra,414B,414,,,Honorable Mention (Top 50%),,,285.5
+7855,Tommy Cao,2026,Algebra,414C,414,,,Honorable Mention (Top 50%),,,285.5
+5793,Linus Tan,2026,Algebra,414E,414,,,Honorable Mention (Top 50%),,,285.5
+7859,Ayush Anand,2026,Algebra,416B,416,,,Honorable Mention (Top 50%),,,285.5
+5795,Samir Acharya,2026,Algebra,416C,416,,,Honorable Mention (Top 50%),,,285.5
+7860,Spoorthi Madhava,2026,Algebra,416D,416,,,Honorable Mention (Top 50%),,,285.5

@@ -8,15 +8,12 @@ import sys
 from pathlib import Path
 from typing import Any
 
-BMT_AWARD_ORDER: dict[str, int] = {
-    "Top Scores": 0,
-    "Distinguished HM (Top 20%)": 1,
-    "Honorable Mention (Top 50%)": 2,
-}
-
 TOP_SCORES = "Top Scores"
+HIGH_DISTINCTION = "High Distinction (Top 4%)"
 DISTINGUISHED_HM = "Distinguished HM (Top 20%)"
 HONORABLE_MENTION = "Honorable Mention (Top 50%)"
+UNRANKED_AWARDS = (HIGH_DISTINCTION, DISTINGUISHED_HM, HONORABLE_MENTION)
+BMT_AWARD_ORDER = {a: i for i, a in enumerate((TOP_SCORES, *UNRANKED_AWARDS))}
 
 
 def _fmt_mcp_rank(v: float) -> str:
@@ -30,17 +27,10 @@ def _fmt_mcp_rank(v: float) -> str:
 def assign_bmt_mcp_ranks(rows: list[dict[str, Any]]) -> None:
     """
     Set mcp_rank per docs/articles/mcp.md (bmt mode): Top Scores use average-rank-for-ties
-    on published rank; DHM and HM each use the midpoint of their contiguous position block
-    among listed awardees (positions follow Top, then DHM, then HM).
+    on published rank; unranked tiers use the midpoint of their contiguous position block.
     Mutates rows in place; preserves list order.
     """
     top = [r for r in rows if (r.get("award") or "").strip() == TOP_SCORES]
-    dhm = [r for r in rows if (r.get("award") or "").strip() == DISTINGUISHED_HM]
-    hm = [r for r in rows if (r.get("award") or "").strip() == HONORABLE_MENTION]
-
-    n_top = len(top)
-    n_dhm = len(dhm)
-    n_hm = len(hm)
 
     def _rank_sort_key(r: dict[str, Any]) -> float:
         s = (r.get("rank") or "").strip()
@@ -52,7 +42,6 @@ def assign_bmt_mcp_ranks(rows: list[dict[str, Any]]) -> None:
     top_sorted = sorted(top, key=_rank_sort_key)
     pos = 1
     i = 0
-    mcp_by_id: dict[int, str] = {}
 
     while i < len(top_sorted):
         rk = _rank_sort_key(top_sorted[i])
@@ -63,30 +52,16 @@ def assign_bmt_mcp_ranks(rows: list[dict[str, Any]]) -> None:
         avg_pos = (pos + pos + k - 1) / 2.0
         mr = _fmt_mcp_rank(avg_pos)
         for r in top_sorted[i:j]:
-            mcp_by_id[id(r)] = mr
+            r["mcp_rank"] = mr
         pos += k
         i = j
 
-    dhm_mr = ""
-    if n_dhm:
-        lo = n_top + 1
-        hi = n_top + n_dhm
-        dhm_mr = _fmt_mcp_rank((lo + hi) / 2.0)
-
-    hm_mr = ""
-    if n_hm:
-        lo = n_top + n_dhm + 1
-        hi = n_top + n_dhm + n_hm
-        hm_mr = _fmt_mcp_rank((lo + hi) / 2.0)
-
-    for r in rows:
-        a = (r.get("award") or "").strip()
-        if a == TOP_SCORES:
-            r["mcp_rank"] = mcp_by_id.get(id(r), "")
-        elif a == DISTINGUISHED_HM:
-            r["mcp_rank"] = dhm_mr
-        elif a == HONORABLE_MENTION:
-            r["mcp_rank"] = hm_mr
+    for award in UNRANKED_AWARDS:
+        tier = [r for r in rows if (r.get("award") or "").strip() == award]
+        midpoint = _fmt_mcp_rank(pos + (len(tier) - 1) / 2)
+        for r in tier:
+            r["mcp_rank"] = midpoint
+        pos += len(tier)
 
 
 def award_rank(award: str) -> int:
@@ -108,7 +83,7 @@ def _int_or_big(s: str) -> int:
 
 def dedupe_bmt_dict_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """
-    Keep one row per student_id — the best award tier (Top Scores > DHM > HM).
+    Keep one row per student_id — the best award tier (Top Scores > HD > DHM > HM).
 
     Tie-break within tier: lower mcp_rank, then earlier input order among candidates.
 
@@ -192,10 +167,7 @@ def main() -> int:
     changed = 0
     removed = 0
     for folder in ("bmt", "bmt-algebra", "bmt-calculus", "bmt-discrete", "bmt-geometry"):
-        for year in (2023, 2024, 2025):
-            p = contests / folder / f"year={year}" / "results.csv"
-            if not p.is_file():
-                continue
+        for p in sorted((contests / folder).glob("year=*/results.csv")):
             ok, n = normalize_bmt_results_csv(p)
             if ok:
                 changed += 1

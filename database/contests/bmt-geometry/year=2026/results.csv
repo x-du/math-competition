@@ -1,0 +1,255 @@
+student_id,student_name,year,subject,bmt_student_id,team_id,team,school,award,rank,score,mcp_rank
+69,Connor Leong,2026,Geometry,367E,367,Vihaan and his 5 goons,Goon Inc.,Top Scores,1,9,1
+911,Eric Zou,2026,Geometry,008A,008,Koala,Koala,Top Scores,2,8,2
+383,Laura Wang,2026,Geometry,367D,367,Vihaan and his 5 goons,Goon Inc.,Top Scores,3,8,3
+1810,Edward Zeng,2026,Geometry,008F,008,Koala,Koala,Top Scores,4,8,4
+2508,Ben Oh,2026,Geometry,354B,354,Lynbrook Sleepy,Lynbrook High School,Top Scores,5,8,5
+372,Eric Shu,2026,Geometry,008C,008,Koala,Koala,High Distinction (Top 4%),,,14
+7295,Robert Wu,2026,Geometry,027D,027,,,High Distinction (Top 4%),,,14
+7037,Ella Feng,2026,Geometry,076C,076,MVLA,MVLA Math,High Distinction (Top 4%),,,14
+1286,Aarav Mann,2026,Geometry,121F,121,Harker Sigma,The Harker School,High Distinction (Top 4%),,,14
+4625,Ashwin Shekhar,2026,Geometry,189E,189,AlphaStar Triangulum,AlphaStar Academy,High Distinction (Top 4%),,,14
+17,Dylan Wang,2026,Geometry,191B,191,AlphaStar Sagittarius,AlphaStar Academy,High Distinction (Top 4%),,,14
+6040,Ruoyu Zhou,2026,Geometry,191F,191,AlphaStar Sagittarius,AlphaStar Academy,High Distinction (Top 4%),,,14
+1973,Yuan Xing,2026,Geometry,287B,287,Monta Vista Clubs,Monta Vista High School,High Distinction (Top 4%),,,14
+6197,Peilin Lan,2026,Geometry,287C,287,Monta Vista Clubs,Monta Vista High School,High Distinction (Top 4%),,,14
+7186,Kushal Jonnadula,2026,Geometry,327C,327,Random Math Team Red,Random Math,High Distinction (Top 4%),,,14
+2370,Junu Pae,2026,Geometry,335B,335,,,High Distinction (Top 4%),,,14
+338,Katrina Liu,2026,Geometry,336B,336,,,High Distinction (Top 4%),,,14
+992,Aidan Bai,2026,Geometry,338A,338,CCA Conspiracy,Canyon Crest Academy,High Distinction (Top 4%),,,14
+28,Rohan Nayak Mallick,2026,Geometry,338B,338,CCA Conspiracy,Canyon Crest Academy,High Distinction (Top 4%),,,14
+2369,Sidharth Midhun,2026,Geometry,355D,355,,,High Distinction (Top 4%),,,14
+19,Vihaan Gupta,2026,Geometry,367A,367,Vihaan and his 5 goons,Goon Inc.,High Distinction (Top 4%),,,14
+7787,Jack Chen,2026,Geometry,370D,370,,,High Distinction (Top 4%),,,14
+7079,Larry Zhao,2026,Geometry,002F,002,,,Distinguished HM (Top 20%),,,62.5
+341,Alex Zhan,2026,Geometry,008B,008,Koala,Koala,Distinguished HM (Top 20%),,,62.5
+1050,Jonathan Yu,2026,Geometry,012D,012,Davidson Academy Phoenix,Davidson Academy,Distinguished HM (Top 20%),,,62.5
+7320,Qinmeng Wang,2026,Geometry,049D,049,,,Distinguished HM (Top 20%),,,62.5
+3170,Steven Shu,2026,Geometry,050A,050,,,Distinguished HM (Top 20%),,,62.5
+358,Franklin Zhou,2026,Geometry,058D,058,,,Distinguished HM (Top 20%),,,62.5
+1404,Katherine Long,2026,Geometry,065D,065,,,Distinguished HM (Top 20%),,,62.5
+7342,Abraham Alex,2026,Geometry,071F,071,,,Distinguished HM (Top 20%),,,62.5
+1947,Tejo Madhavarapu,2026,Geometry,074B,074,,,Distinguished HM (Top 20%),,,62.5
+6216,Ansh Taneja,2026,Geometry,076B,076,MVLA,MVLA Math,Distinguished HM (Top 20%),,,62.5
+4099,Vihaan Byahatti,2026,Geometry,076D,076,MVLA,MVLA Math,Distinguished HM (Top 20%),,,62.5
+1396,Camea Caprita,2026,Geometry,076E,076,MVLA,MVLA Math,Distinguished HM (Top 20%),,,62.5
+7363,Venkat Sainathan Javvadi,2026,Geometry,081F,081,,,Distinguished HM (Top 20%),,,62.5
+7378,Aarav Uniyal,2026,Geometry,090C,090,,,Distinguished HM (Top 20%),,,62.5
+6896,Brian Guo,2026,Geometry,095A,095,BIF Blue,BIF,Distinguished HM (Top 20%),,,62.5
+1939,Kristiyan Kurtev,2026,Geometry,123C,123,Harker Omega,The Harker School,Distinguished HM (Top 20%),,,62.5
+6224,Ryan Santosh,2026,Geometry,124C,124,Harker Epsilon,The Harker School,Distinguished HM (Top 20%),,,62.5
+4406,Daniel Jin,2026,Geometry,132B,132,GMC Ammunition,Gunn Math Circle,Distinguished HM (Top 20%),,,62.5
+7443,Ryan Kim,2026,Geometry,132D,132,GMC Ammunition,Gunn Math Circle,Distinguished HM (Top 20%),,,62.5
+2198,Aarush Rachakonda,2026,Geometry,132E,132,GMC Ammunition,Gunn Math Circle,Distinguished HM (Top 20%),,,62.5
+3758,Sitar Eswar,2026,Geometry,135E,135,,,Distinguished HM (Top 20%),,,62.5
+7459,Jasper Cao,2026,Geometry,143E,143,,,Distinguished HM (Top 20%),,,62.5
+1002,Alexander Ruan,2026,Geometry,172E,172,,,Distinguished HM (Top 20%),,,62.5
+4185,Alex Wen,2026,Geometry,182C,182,,,Distinguished HM (Top 20%),,,62.5
+5645,Jason Yang,2026,Geometry,186B,186,,,Distinguished HM (Top 20%),,,62.5
+5837,Rebeca Costin,2026,Geometry,187B,187,,,Distinguished HM (Top 20%),,,62.5
+357,Ryan Bansal,2026,Geometry,191A,191,AlphaStar Sagittarius,AlphaStar Academy,Distinguished HM (Top 20%),,,62.5
+2717,Katherine Li,2026,Geometry,191D,191,AlphaStar Sagittarius,AlphaStar Academy,Distinguished HM (Top 20%),,,62.5
+7532,Ava Bull,2026,Geometry,192C,192,,,Distinguished HM (Top 20%),,,62.5
+2367,Liana Lee,2026,Geometry,192F,192,,,Distinguished HM (Top 20%),,,62.5
+5857,Ella Zheng,2026,Geometry,199A,199,,,Distinguished HM (Top 20%),,,62.5
+5832,Eason Li,2026,Geometry,199B,199,,,Distinguished HM (Top 20%),,,62.5
+6120,Johann Qiu,2026,Geometry,199E,199,,,Distinguished HM (Top 20%),,,62.5
+7563,Dylan Handy,2026,Geometry,202F,202,,,Distinguished HM (Top 20%),,,62.5
+912,Brett Chang,2026,Geometry,205A,205,,,Distinguished HM (Top 20%),,,62.5
+7570,Benjamin Zhou,2026,Geometry,205D,205,,,Distinguished HM (Top 20%),,,62.5
+7572,Jerry Zhang,2026,Geometry,205F,205,,,Distinguished HM (Top 20%),,,62.5
+6037,Anlong Liu,2026,Geometry,212B,212,,,Distinguished HM (Top 20%),,,62.5
+932,Leo Zeng,2026,Geometry,212E,212,,,Distinguished HM (Top 20%),,,62.5
+6769,Arjun Garg,2026,Geometry,230A,230,,,Distinguished HM (Top 20%),,,62.5
+7602,Ryan Zhou,2026,Geometry,231C,231,,,Distinguished HM (Top 20%),,,62.5
+1732,Yichen Wu,2026,Geometry,252B,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,62.5
+5717,Alexander Shi,2026,Geometry,260D,260,,,Distinguished HM (Top 20%),,,62.5
+6223,Ruixun Du,2026,Geometry,270E,270,,,Distinguished HM (Top 20%),,,62.5
+5858,Natalie Yao,2026,Geometry,288F,288,,,Distinguished HM (Top 20%),,,62.5
+6025,Iurii Kirpichev,2026,Geometry,299B,299,,,Distinguished HM (Top 20%),,,62.5
+5898,Daniel Zhang,2026,Geometry,306A,306,,,Distinguished HM (Top 20%),,,62.5
+1650,Isabella Li,2026,Geometry,307B,307,,,Distinguished HM (Top 20%),,,62.5
+2360,Joey Guo,2026,Geometry,323B,323,,,Distinguished HM (Top 20%),,,62.5
+2375,Simon Yang,2026,Geometry,327B,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,62.5
+7038,Skanda Mahesh,2026,Geometry,327D,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,62.5
+6042,Nandan Surabhi,2026,Geometry,327E,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,62.5
+5886,Raghav Joshi,2026,Geometry,327F,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,62.5
+7728,Gunveer Shergill,2026,Geometry,328B,328,,,Distinguished HM (Top 20%),,,62.5
+7738,Elena Zhu,2026,Geometry,334B,334,,,Distinguished HM (Top 20%),,,62.5
+7741,Cyra Su,2026,Geometry,334E,334,,,Distinguished HM (Top 20%),,,62.5
+6201,Rishav Bhattacharjee,2026,Geometry,335F,335,,,Distinguished HM (Top 20%),,,62.5
+1833,Dylan Kim,2026,Geometry,336A,336,,,Distinguished HM (Top 20%),,,62.5
+7745,Harshita Singh,2026,Geometry,337A,337,,,Distinguished HM (Top 20%),,,62.5
+5595,Junwon Jahng,2026,Geometry,338C,338,CCA Conspiracy,Canyon Crest Academy,Distinguished HM (Top 20%),,,62.5
+3840,Kevin Yang,2026,Geometry,338D,338,CCA Conspiracy,Canyon Crest Academy,Distinguished HM (Top 20%),,,62.5
+379,Zhenghua Xie,2026,Geometry,338E,338,CCA Conspiracy,Canyon Crest Academy,Distinguished HM (Top 20%),,,62.5
+7752,Sumeet Sinha,2026,Geometry,341D,341,,,Distinguished HM (Top 20%),,,62.5
+3707,Aria Sanil,2026,Geometry,347A,347,,,Distinguished HM (Top 20%),,,62.5
+1342,Tianlin Jessica Liu,2026,Geometry,351B,351,,,Distinguished HM (Top 20%),,,62.5
+1741,Tanish Kolhe,2026,Geometry,351D,351,,,Distinguished HM (Top 20%),,,62.5
+1019,Ishaan Mittal,2026,Geometry,351F,351,,,Distinguished HM (Top 20%),,,62.5
+838,Jason Bo,2026,Geometry,353A,353,Lynbrook Snow White,Lynbrook High School,Distinguished HM (Top 20%),,,62.5
+6809,Ethan Wu,2026,Geometry,353C,353,Lynbrook Snow White,Lynbrook High School,Distinguished HM (Top 20%),,,62.5
+842,Justin Kim,2026,Geometry,353D,353,Lynbrook Snow White,Lynbrook High School,Distinguished HM (Top 20%),,,62.5
+1051,Benjamin Zhang,2026,Geometry,354E,354,Lynbrook Sleepy,Lynbrook High School,Distinguished HM (Top 20%),,,62.5
+4166,Ian Kweon,2026,Geometry,358D,358,,,Distinguished HM (Top 20%),,,62.5
+7792,Aditya Ashok,2026,Geometry,372E,372,,,Distinguished HM (Top 20%),,,62.5
+1740,Fiona Liu,2026,Geometry,374C,374,Saratoga 1,Saratoga High School,Distinguished HM (Top 20%),,,62.5
+6143,Praneet Udgata,2026,Geometry,376D,376,,,Distinguished HM (Top 20%),,,62.5
+7805,Ryan Li,2026,Geometry,384B,384,,,Distinguished HM (Top 20%),,,62.5
+6087,Leo Xie,2026,Geometry,390B,390,,,Distinguished HM (Top 20%),,,62.5
+7835,Aarush T,2026,Geometry,396A,396,Beast Academy,Beast Academy,Distinguished HM (Top 20%),,,62.5
+7840,Xintang Gu,2026,Geometry,400B,400,,,Distinguished HM (Top 20%),,,62.5
+6204,Anshul Panda,2026,Geometry,400E,400,,,Distinguished HM (Top 20%),,,62.5
+7043,Alan Ding,2026,Geometry,006E,006,High Tide Math,High Tide Math,Honorable Mention (Top 50%),,,178.5
+7285,Daniel Yan,2026,Geometry,017D,017,,,Honorable Mention (Top 50%),,,178.5
+7287,Alton Zhao,2026,Geometry,017F,017,,,Honorable Mention (Top 50%),,,178.5
+6140,Yamei Li,2026,Geometry,041A,041,,,Honorable Mention (Top 50%),,,178.5
+3634,Bryant Hu,2026,Geometry,044A,044,,,Honorable Mention (Top 50%),,,178.5
+7310,Ivan Zhou,2026,Geometry,044C,044,,,Honorable Mention (Top 50%),,,178.5
+6027,Yuze Zheng,2026,Geometry,044D,044,,,Honorable Mention (Top 50%),,,178.5
+7311,Joshua Zheng,2026,Geometry,045A,045,,,Honorable Mention (Top 50%),,,178.5
+3825,Dylan Huang,2026,Geometry,045B,045,,,Honorable Mention (Top 50%),,,178.5
+6146,Dylan Raman,2026,Geometry,045F,045,,,Honorable Mention (Top 50%),,,178.5
+4178,Sayan Singh,2026,Geometry,047E,047,,,Honorable Mention (Top 50%),,,178.5
+6150,Fan Jin,2026,Geometry,047F,047,,,Honorable Mention (Top 50%),,,178.5
+1793,Lucas Lin,2026,Geometry,048A,048,,,Honorable Mention (Top 50%),,,178.5
+7322,Jaehyung Jung,2026,Geometry,049F,049,,,Honorable Mention (Top 50%),,,178.5
+5801,Avi Malhotra,2026,Geometry,074C,074,,,Honorable Mention (Top 50%),,,178.5
+3844,Mihika Bobbarjung,2026,Geometry,075A,075,,,Honorable Mention (Top 50%),,,178.5
+7355,Naman Chitlur,2026,Geometry,078F,078,,,Honorable Mention (Top 50%),,,178.5
+7357,Selwin Dsouza,2026,Geometry,079B,079,,,Honorable Mention (Top 50%),,,178.5
+7360,Aarav Bhargava,2026,Geometry,079F,079,,,Honorable Mention (Top 50%),,,178.5
+7362,Ridhim Bansal,2026,Geometry,081B,081,,,Honorable Mention (Top 50%),,,178.5
+7364,Vaibhav Pravin,2026,Geometry,082B,082,,,Honorable Mention (Top 50%),,,178.5
+6059,Aariv Aggarwal,2026,Geometry,084A,084,,,Honorable Mention (Top 50%),,,178.5
+7369,Wonbin Cho,2026,Geometry,084C,084,,,Honorable Mention (Top 50%),,,178.5
+6931,Vansh Jariwala,2026,Geometry,084E,084,,,Honorable Mention (Top 50%),,,178.5
+7160,Arnav Jadia,2026,Geometry,085D,085,,,Honorable Mention (Top 50%),,,178.5
+6060,Arjun Pillai,2026,Geometry,086F,086,,,Honorable Mention (Top 50%),,,178.5
+7373,Ridhiman Patwari,2026,Geometry,088A,088,,,Honorable Mention (Top 50%),,,178.5
+7375,Isaac Chen,2026,Geometry,088D,088,,,Honorable Mention (Top 50%),,,178.5
+7381,Xinyu Zheng,2026,Geometry,093A,093,,,Honorable Mention (Top 50%),,,178.5
+7383,Jiaming Chen,2026,Geometry,093C,093,,,Honorable Mention (Top 50%),,,178.5
+7384,Houxi Chen,2026,Geometry,093E,093,,,Honorable Mention (Top 50%),,,178.5
+6171,Gabriel Wang,2026,Geometry,095F,095,BIF Blue,BIF,Honorable Mention (Top 50%),,,178.5
+6213,Chris Chen,2026,Geometry,101D,101,,,Honorable Mention (Top 50%),,,178.5
+5807,Brian Su,2026,Geometry,101E,101,,,Honorable Mention (Top 50%),,,178.5
+945,Alex Chen,2026,Geometry,101F,101,,,Honorable Mention (Top 50%),,,178.5
+7402,Ian Kim,2026,Geometry,103C,103,,,Honorable Mention (Top 50%),,,178.5
+1076,Kevin Li,2026,Geometry,108A,108,,,Honorable Mention (Top 50%),,,178.5
+7409,Mark Kao,2026,Geometry,108E,108,,,Honorable Mention (Top 50%),,,178.5
+322,Andrew Shi,2026,Geometry,121B,121,Harker Sigma,The Harker School,Honorable Mention (Top 50%),,,178.5
+6067,Avi Agarwal,2026,Geometry,130A,130,,,Honorable Mention (Top 50%),,,178.5
+6209,Mehul Bhattacharya,2026,Geometry,130D,130,,,Honorable Mention (Top 50%),,,178.5
+1795,Alex Tsagaan,2026,Geometry,132C,132,GMC Ammunition,Gunn Math Circle,Honorable Mention (Top 50%),,,178.5
+2170,Sean Gao,2026,Geometry,132F,132,GMC Ammunition,Gunn Math Circle,Honorable Mention (Top 50%),,,178.5
+1962,Atticus Masuzawa,2026,Geometry,141A,141,,,Honorable Mention (Top 50%),,,178.5
+7455,Owen Luo,2026,Geometry,141B,141,,,Honorable Mention (Top 50%),,,178.5
+2186,Thomas McCurley,2026,Geometry,141C,141,,,Honorable Mention (Top 50%),,,178.5
+6912,Liyue Xiao,2026,Geometry,141F,141,,,Honorable Mention (Top 50%),,,178.5
+7457,Jason Tan,2026,Geometry,143A,143,,,Honorable Mention (Top 50%),,,178.5
+6023,Tianran Li,2026,Geometry,146A,146,Bishop’s Kumquats,Bishops Math Club,Honorable Mention (Top 50%),,,178.5
+1590,Adrian Fong,2026,Geometry,146C,146,Bishop’s Kumquats,Bishops Math Club,Honorable Mention (Top 50%),,,178.5
+7463,Lucas Bejar,2026,Geometry,147C,147,,,Honorable Mention (Top 50%),,,178.5
+7464,Claire Li,2026,Geometry,147D,147,,,Honorable Mention (Top 50%),,,178.5
+6024,Adam Fang,2026,Geometry,147F,147,,,Honorable Mention (Top 50%),,,178.5
+5834,Asher Luo,2026,Geometry,152A,152,,,Honorable Mention (Top 50%),,,178.5
+7474,Daniel Zhu,2026,Geometry,152F,152,,,Honorable Mention (Top 50%),,,178.5
+7480,Arthur Chen,2026,Geometry,154C,154,,,Honorable Mention (Top 50%),,,178.5
+7481,Oliver Kundel,2026,Geometry,154D,154,,,Honorable Mention (Top 50%),,,178.5
+7492,Aadhya Chandrakanth,2026,Geometry,158D,158,,,Honorable Mention (Top 50%),,,178.5
+7495,Kushagra Jha,2026,Geometry,161C,161,,,Honorable Mention (Top 50%),,,178.5
+6240,Muhammad Sheriff,2026,Geometry,161F,161,,,Honorable Mention (Top 50%),,,178.5
+2653,Aidan Cao,2026,Geometry,164F,164,,,Honorable Mention (Top 50%),,,178.5
+7505,Darren Huang,2026,Geometry,167D,167,,,Honorable Mention (Top 50%),,,178.5
+7517,Adrian Ivanov,2026,Geometry,176D,176,,,Honorable Mention (Top 50%),,,178.5
+5950,Benjamin Ha,2026,Geometry,177B,177,,,Honorable Mention (Top 50%),,,178.5
+6950,Isabelle Hu,2026,Geometry,180D,180,,,Honorable Mention (Top 50%),,,178.5
+1719,Lusen Yao,2026,Geometry,186E,186,,,Honorable Mention (Top 50%),,,178.5
+2503,Shreyus Sane,2026,Geometry,189B,189,AlphaStar Triangulum,AlphaStar Academy,Honorable Mention (Top 50%),,,178.5
+6039,Brian Lai,2026,Geometry,190C,190,,,Honorable Mention (Top 50%),,,178.5
+6108,Caroline Yuan,2026,Geometry,192A,192,,,Honorable Mention (Top 50%),,,178.5
+1763,Elizabeth Ying,2026,Geometry,192B,192,,,Honorable Mention (Top 50%),,,178.5
+1359,Alena Kutsuk,2026,Geometry,192D,192,,,Honorable Mention (Top 50%),,,178.5
+3079,Minkyul Kim,2026,Geometry,202C,202,,,Honorable Mention (Top 50%),,,178.5
+7013,Shane Lee,2026,Geometry,202D,202,,,Honorable Mention (Top 50%),,,178.5
+7564,John-Paul Hoang,2026,Geometry,203A,203,,,Honorable Mention (Top 50%),,,178.5
+1037,Evan Li,2026,Geometry,205B,205,,,Honorable Mention (Top 50%),,,178.5
+3673,Pranay Bokde,2026,Geometry,208F,208,,,Honorable Mention (Top 50%),,,178.5
+7582,Akshata Satheesh Kumar,2026,Geometry,214A,214,,,Honorable Mention (Top 50%),,,178.5
+7593,Parth Tomar,2026,Geometry,219D,219,,,Honorable Mention (Top 50%),,,178.5
+2969,Lucas Cai,2026,Geometry,226F,226,,,Honorable Mention (Top 50%),,,178.5
+1899,Pengyu Chen,2026,Geometry,238B,238,,,Honorable Mention (Top 50%),,,178.5
+6228,Jason Wang,2026,Geometry,238E,238,,,Honorable Mention (Top 50%),,,178.5
+7611,Maylene Song,2026,Geometry,238F,238,,,Honorable Mention (Top 50%),,,178.5
+7612,Marcus Li,2026,Geometry,239B,239,,,Honorable Mention (Top 50%),,,178.5
+5947,Michael Hou,2026,Geometry,241B,241,,,Honorable Mention (Top 50%),,,178.5
+6086,Kristen Zhou,2026,Geometry,245C,245,,,Honorable Mention (Top 50%),,,178.5
+7624,Anna Wu,2026,Geometry,247B,247,,,Honorable Mention (Top 50%),,,178.5
+6221,Melody Song,2026,Geometry,251F,251,,,Honorable Mention (Top 50%),,,178.5
+7641,Grayson Liu,2026,Geometry,258A,258,,,Honorable Mention (Top 50%),,,178.5
+6100,Dennis Yang,2026,Geometry,261B,261,,,Honorable Mention (Top 50%),,,178.5
+6856,Everett Keninger,2026,Geometry,261E,261,,,Honorable Mention (Top 50%),,,178.5
+6170,Ashwin Ganapathi,2026,Geometry,269B,269,,,Honorable Mention (Top 50%),,,178.5
+5262,Rayming Ye,2026,Geometry,272C,272,,,Honorable Mention (Top 50%),,,178.5
+7671,Jimmy Lu,2026,Geometry,283B,283,,,Honorable Mention (Top 50%),,,178.5
+7672,Michael Chen,2026,Geometry,283C,283,,,Honorable Mention (Top 50%),,,178.5
+7677,Gary Zhang,2026,Geometry,285C,285,,,Honorable Mention (Top 50%),,,178.5
+1224,Ethan Han,2026,Geometry,285D,285,,,Honorable Mention (Top 50%),,,178.5
+3061,Jasper Leung,2026,Geometry,286D,286,,,Honorable Mention (Top 50%),,,178.5
+5999,Arjun Rayankula,2026,Geometry,288B,288,,,Honorable Mention (Top 50%),,,178.5
+7682,Aryaman Verma,2026,Geometry,289A,289,,,Honorable Mention (Top 50%),,,178.5
+6109,Shawn Zeng,2026,Geometry,289B,289,,,Honorable Mention (Top 50%),,,178.5
+5835,Rajit Pandey,2026,Geometry,290B,290,,,Honorable Mention (Top 50%),,,178.5
+7685,Yutong Chen,2026,Geometry,290D,290,,,Honorable Mention (Top 50%),,,178.5
+7694,Ojasvee Chaurasia,2026,Geometry,295D,295,,,Honorable Mention (Top 50%),,,178.5
+6238,Aditya Hariharan,2026,Geometry,299A,299,,,Honorable Mention (Top 50%),,,178.5
+7705,Lisa Jacob,2026,Geometry,301B,301,,,Honorable Mention (Top 50%),,,178.5
+6149,Sabina Erkbol,2026,Geometry,301D,301,,,Honorable Mention (Top 50%),,,178.5
+1809,Eli Ying,2026,Geometry,307D,307,,,Honorable Mention (Top 50%),,,178.5
+7715,Dylan Cannon,2026,Geometry,315B,315,,,Honorable Mention (Top 50%),,,178.5
+7716,Aariv Dhanuka,2026,Geometry,316B,316,,,Honorable Mention (Top 50%),,,178.5
+7717,Sanaa Joshi,2026,Geometry,316E,316,,,Honorable Mention (Top 50%),,,178.5
+6128,Ishaan Mishra,2026,Geometry,328D,328,,,Honorable Mention (Top 50%),,,178.5
+7063,Brian Liu,2026,Geometry,332D,332,,,Honorable Mention (Top 50%),,,178.5
+7742,Patrick Zheng,2026,Geometry,335A,335,,,Honorable Mention (Top 50%),,,178.5
+6021,Rebecca Luo,2026,Geometry,335D,335,,,Honorable Mention (Top 50%),,,178.5
+6081,Aditya Bisain,2026,Geometry,335E,335,,,Honorable Mention (Top 50%),,,178.5
+7744,Sophia Hua,2026,Geometry,336D,336,,,Honorable Mention (Top 50%),,,178.5
+7746,Joshua Hsu,2026,Geometry,337B,337,,,Honorable Mention (Top 50%),,,178.5
+377,Xiaoran Han,2026,Geometry,338F,338,CCA Conspiracy,Canyon Crest Academy,Honorable Mention (Top 50%),,,178.5
+2362,Lionel Ip,2026,Geometry,340A,340,,,Honorable Mention (Top 50%),,,178.5
+6203,Carter Cai,2026,Geometry,340F,340,,,Honorable Mention (Top 50%),,,178.5
+7755,Ruby Hernandez Cruz,2026,Geometry,343E,343,,,Honorable Mention (Top 50%),,,178.5
+3674,William Sun,2026,Geometry,347D,347,,,Honorable Mention (Top 50%),,,178.5
+7758,Daniel Jiang,2026,Geometry,348D,348,,,Honorable Mention (Top 50%),,,178.5
+1888,Brian Lu,2026,Geometry,350B,350,,,Honorable Mention (Top 50%),,,178.5
+6163,Yutong Qiu,2026,Geometry,350C,350,,,Honorable Mention (Top 50%),,,178.5
+3842,Mason Shu,2026,Geometry,350E,350,,,Honorable Mention (Top 50%),,,178.5
+7760,Wesley Shen,2026,Geometry,351A,351,,,Honorable Mention (Top 50%),,,178.5
+6158,Evan Gai,2026,Geometry,352D,352,Lynbrook Doc,Lynbrook High School,Honorable Mention (Top 50%),,,178.5
+6299,Max Wang,2026,Geometry,353E,353,Lynbrook Snow White,Lynbrook High School,Honorable Mention (Top 50%),,,178.5
+4277,Arthur Chang,2026,Geometry,353F,353,Lynbrook Snow White,Lynbrook High School,Honorable Mention (Top 50%),,,178.5
+1734,Sohum Uttamchandani,2026,Geometry,354C,354,Lynbrook Sleepy,Lynbrook High School,Honorable Mention (Top 50%),,,178.5
+7768,Hanson Li,2026,Geometry,357B,357,,,Honorable Mention (Top 50%),,,178.5
+7769,Bohan Yang,2026,Geometry,357C,357,,,Honorable Mention (Top 50%),,,178.5
+7771,Philip Kohr,2026,Geometry,357E,357,,,Honorable Mention (Top 50%),,,178.5
+7774,Arya Dua,2026,Geometry,361B,361,,,Honorable Mention (Top 50%),,,178.5
+1967,Allinah Zhan,2026,Geometry,368B,368,,,Honorable Mention (Top 50%),,,178.5
+6905,Yuenjen Li,2026,Geometry,372A,372,,,Honorable Mention (Top 50%),,,178.5
+6111,Seungheon Yoo,2026,Geometry,373B,373,,,Honorable Mention (Top 50%),,,178.5
+4189,Hao Ding,2026,Geometry,374B,374,Saratoga 1,Saratoga High School,Honorable Mention (Top 50%),,,178.5
+7062,Yuenching Shao,2026,Geometry,374F,374,Saratoga 1,Saratoga High School,Honorable Mention (Top 50%),,,178.5
+7801,Jason Du,2026,Geometry,381D,381,,,Honorable Mention (Top 50%),,,178.5
+6787,Arnav Kumar,2026,Geometry,383A,383,,,Honorable Mention (Top 50%),,,178.5
+2410,Ayan Sharma,2026,Geometry,383D,383,,,Honorable Mention (Top 50%),,,178.5
+2443,Seojin Kim,2026,Geometry,383F,383,,,Honorable Mention (Top 50%),,,178.5
+7804,Evan Wang,2026,Geometry,384A,384,,,Honorable Mention (Top 50%),,,178.5
+7808,Aaron Wang,2026,Geometry,385D,385,,,Honorable Mention (Top 50%),,,178.5
+7815,Steve Zhao,2026,Geometry,388A,388,,,Honorable Mention (Top 50%),,,178.5
+5805,Evan Jiang,2026,Geometry,389D,389,,,Honorable Mention (Top 50%),,,178.5
+4681,Arhan Saha,2026,Geometry,390F,390,,,Honorable Mention (Top 50%),,,178.5
+7843,Shaili Cate,2026,Geometry,401B,401,,,Honorable Mention (Top 50%),,,178.5
+7853,Aashish Isaac,2026,Geometry,413F,413,,,Honorable Mention (Top 50%),,,178.5
+5792,Haani Khurshid,2026,Geometry,414A,414,,,Honorable Mention (Top 50%),,,178.5

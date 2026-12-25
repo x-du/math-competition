@@ -1,0 +1,139 @@
+student_id,student_name,year,subject,bmt_student_id,team_id,team,school,award,rank,score,mcp_rank
+21,David Fox,2026,Calculus,367F,367,Vihaan and his 5 goons,Goon Inc.,Top Scores,1,8,1
+4317,Daniel Li,2026,Calculus,189D,189,AlphaStar Triangulum,AlphaStar Academy,Top Scores,2,8,2
+7090,Ryan Wang,2026,Calculus,354D,354,Lynbrook Sleepy,Lynbrook High School,Top Scores,3,7,3
+7265,Rishabh Saha,2026,Calculus,010C,010,,,High Distinction (Top 4%),,,7
+6098,Gavin Wang,2026,Calculus,261F,261,,,High Distinction (Top 4%),,,7
+6025,Iurii Kirpichev,2026,Calculus,299B,299,,,High Distinction (Top 4%),,,7
+2352,Jayden Gong,2026,Calculus,340C,340,,,High Distinction (Top 4%),,,7
+1029,Atticus Stewart,2026,Calculus,367B,367,Vihaan and his 5 goons,Goon Inc.,High Distinction (Top 4%),,,7
+38,Andy Lu,2026,Calculus,374E,374,Saratoga 1,Saratoga High School,High Distinction (Top 4%),,,7
+6088,Mrinal Agarwal,2026,Calculus,389C,389,,,High Distinction (Top 4%),,,7
+6250,Alvin Zhu,2026,Calculus,012E,012,Davidson Academy Phoenix,Davidson Academy,Distinguished HM (Top 20%),,,29
+229,Alexander Sun,2026,Calculus,025F,025,Texas Alderaan,Austin Math Circle,Distinguished HM (Top 20%),,,29
+5703,Ryan Lu,2026,Calculus,041B,041,,,Distinguished HM (Top 20%),,,29
+3967,Ojasya Machiraju,2026,Calculus,044B,044,,,Distinguished HM (Top 20%),,,29
+2409,Oscar Varodayan,2026,Calculus,047B,047,,,Distinguished HM (Top 20%),,,29
+1018,Nolan Lin,2026,Calculus,058F,058,,,Distinguished HM (Top 20%),,,29
+3819,Benjamin Li,2026,Calculus,120C,120,,,Distinguished HM (Top 20%),,,29
+1822,Elaine Xu,2026,Calculus,123F,123,Harker Omega,The Harker School,Distinguished HM (Top 20%),,,29
+1802,Daniel Zhu,2026,Calculus,124F,124,Harker Epsilon,The Harker School,Distinguished HM (Top 20%),,,29
+7433,Mark Han,2026,Calculus,127D,127,Harker Beta,The Harker School,Distinguished HM (Top 20%),,,29
+1795,Alex Tsagaan,2026,Calculus,132C,132,GMC Ammunition,Gunn Math Circle,Distinguished HM (Top 20%),,,29
+6156,James Dong,2026,Calculus,133E,133,,,Distinguished HM (Top 20%),,,29
+7444,Keshav Vasanth,2026,Calculus,135C,135,,,Distinguished HM (Top 20%),,,29
+7460,Ethan Ben-yehuda,2026,Calculus,146B,146,Bishop’s Kumquats,Bishops Math Club,Distinguished HM (Top 20%),,,29
+7072,Kiran She,2026,Calculus,146E,146,Bishop’s Kumquats,Bishops Math Club,Distinguished HM (Top 20%),,,29
+2505,Aaron Cheng,2026,Calculus,146F,146,Bishop’s Kumquats,Bishops Math Club,Distinguished HM (Top 20%),,,29
+5256,Abigail Kim,2026,Calculus,165A,165,VCHS Warriors 2,Valley Christian High School,Distinguished HM (Top 20%),,,29
+5808,Saatvik Chauhan,2026,Calculus,185A,185,,,Distinguished HM (Top 20%),,,29
+1794,Atticus Lin,2026,Calculus,186F,186,,,Distinguished HM (Top 20%),,,29
+6097,James Micheltorena,2026,Calculus,187E,187,,,Distinguished HM (Top 20%),,,29
+2503,Shreyus Sane,2026,Calculus,189B,189,AlphaStar Triangulum,AlphaStar Academy,Distinguished HM (Top 20%),,,29
+1807,Brandon Nam,2026,Calculus,189C,189,AlphaStar Triangulum,AlphaStar Academy,Distinguished HM (Top 20%),,,29
+385,Ali Zaman,2026,Calculus,191E,191,AlphaStar Sagittarius,AlphaStar Academy,Distinguished HM (Top 20%),,,29
+6769,Arjun Garg,2026,Calculus,230A,230,,,Distinguished HM (Top 20%),,,29
+7606,Sathvik Vedula,2026,Calculus,235D,235,,,Distinguished HM (Top 20%),,,29
+7616,Charles Shao,2026,Calculus,242F,242,,,Distinguished HM (Top 20%),,,29
+6182,Vunal Jinasundera,2026,Calculus,246D,246,,,Distinguished HM (Top 20%),,,29
+2495,Edward Han,2026,Calculus,252A,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,29
+7649,Brian Qian,2026,Calculus,261C,261,,,Distinguished HM (Top 20%),,,29
+6170,Ashwin Ganapathi,2026,Calculus,269B,269,,,Distinguished HM (Top 20%),,,29
+6010,Pranav Krishnapuram,2026,Calculus,287E,287,Monta Vista Clubs,Monta Vista High School,Distinguished HM (Top 20%),,,29
+2434,Satyaki Sen,2026,Calculus,290C,290,,,Distinguished HM (Top 20%),,,29
+5406,Tony Wang,2026,Calculus,292E,292,,,Distinguished HM (Top 20%),,,29
+5946,Paul Sopin,2026,Calculus,314E,314,,,Distinguished HM (Top 20%),,,29
+3606,Anshul Dandekar,2026,Calculus,347B,347,,,Distinguished HM (Top 20%),,,29
+3842,Mason Shu,2026,Calculus,350E,350,,,Distinguished HM (Top 20%),,,29
+822,Charlie Wang,2026,Calculus,384D,384,,,Distinguished HM (Top 20%),,,29
+2506,Nathan Koo,2026,Calculus,001B,001,Lightning Chargers,DP+,Honorable Mention (Top 50%),,,93
+7098,Kaio Deeter,2026,Calculus,002E,002,,,Honorable Mention (Top 50%),,,93
+7266,Shruthi Prabhu,2026,Calculus,011A,011,,,Honorable Mention (Top 50%),,,93
+7289,Matthew Tong,2026,Calculus,019B,019,,,Honorable Mention (Top 50%),,,93
+7290,Benjamin Dong,2026,Calculus,025A,025,Texas Alderaan,Austin Math Circle,Honorable Mention (Top 50%),,,93
+1054,Jayden Zheng,2026,Calculus,025B,025,Texas Alderaan,Austin Math Circle,Honorable Mention (Top 50%),,,93
+7305,Nicholas Kim,2026,Calculus,037B,037,,,Honorable Mention (Top 50%),,,93
+7309,Rain Li,2026,Calculus,041C,041,,,Honorable Mention (Top 50%),,,93
+4192,Wenhai Rong,2026,Calculus,044F,044,,,Honorable Mention (Top 50%),,,93
+1011,Krittika Chandra,2026,Calculus,047C,047,,,Honorable Mention (Top 50%),,,93
+1793,Lucas Lin,2026,Calculus,048A,048,,,Honorable Mention (Top 50%),,,93
+6048,Inhoo Chang,2026,Calculus,051A,051,,,Honorable Mention (Top 50%),,,93
+7071,Reed Truong,2026,Calculus,051C,051,,,Honorable Mention (Top 50%),,,93
+7327,Ethan Zhang,2026,Calculus,051F,051,,,Honorable Mention (Top 50%),,,93
+7331,Julian Juan,2026,Calculus,057C,057,,,Honorable Mention (Top 50%),,,93
+5350,Avery Liang,2026,Calculus,065C,065,,,Honorable Mention (Top 50%),,,93
+3166,Lucas Chen,2026,Calculus,078D,078,,,Honorable Mention (Top 50%),,,93
+7358,Isaac Xue,2026,Calculus,079D,079,,,Honorable Mention (Top 50%),,,93
+7367,Katherine Lu,2026,Calculus,083B,083,,,Honorable Mention (Top 50%),,,93
+3770,Tanvi Nasika,2026,Calculus,086E,086,,,Honorable Mention (Top 50%),,,93
+6060,Arjun Pillai,2026,Calculus,086F,086,,,Honorable Mention (Top 50%),,,93
+6015,Alvin Yu,2026,Calculus,089A,089,,,Honorable Mention (Top 50%),,,93
+7376,Akshun Chinara,2026,Calculus,089E,089,,,Honorable Mention (Top 50%),,,93
+7377,Gabriel Liu,2026,Calculus,089F,089,,,Honorable Mention (Top 50%),,,93
+7382,Lezi Xue,2026,Calculus,093B,093,,,Honorable Mention (Top 50%),,,93
+7383,Jiaming Chen,2026,Calculus,093C,093,,,Honorable Mention (Top 50%),,,93
+7397,Jimmy Fan,2026,Calculus,099B,099,,,Honorable Mention (Top 50%),,,93
+2165,Cameron Rampell,2026,Calculus,121C,121,Harker Sigma,The Harker School,Honorable Mention (Top 50%),,,93
+7426,Taddy Fujimura,2026,Calculus,125C,125,,,Honorable Mention (Top 50%),,,93
+6195,Elliot Boyce,2026,Calculus,131E,131,,,Honorable Mention (Top 50%),,,93
+4406,Daniel Jin,2026,Calculus,132B,132,GMC Ammunition,Gunn Math Circle,Honorable Mention (Top 50%),,,93
+4610,Vikram Tadinada,2026,Calculus,137B,137,,,Honorable Mention (Top 50%),,,93
+2186,Thomas McCurley,2026,Calculus,141C,141,,,Honorable Mention (Top 50%),,,93
+2244,Michael Wang,2026,Calculus,141E,141,,,Honorable Mention (Top 50%),,,93
+7019,Michael Sun,2026,Calculus,146D,146,Bishop’s Kumquats,Bishops Math Club,Honorable Mention (Top 50%),,,93
+7462,Jonathan Huang,2026,Calculus,147B,147,,,Honorable Mention (Top 50%),,,93
+7491,Vishwasri Srinivasan,2026,Calculus,158A,158,,,Honorable Mention (Top 50%),,,93
+1757,Nikita Das,2026,Calculus,158E,158,,,Honorable Mention (Top 50%),,,93
+6251,Pavel Pomozov,2026,Calculus,164C,164,,,Honorable Mention (Top 50%),,,93
+6194,Zhiming Qi,2026,Calculus,172A,172,,,Honorable Mention (Top 50%),,,93
+7514,Zerui Fang,2026,Calculus,172C,172,,,Honorable Mention (Top 50%),,,93
+2432,Nupur Krishnan,2026,Calculus,180A,180,,,Honorable Mention (Top 50%),,,93
+7521,Sohail Adibnia,2026,Calculus,181C,181,,,Honorable Mention (Top 50%),,,93
+2355,Sunay Miduthuri,2026,Calculus,189A,189,AlphaStar Triangulum,AlphaStar Academy,Honorable Mention (Top 50%),,,93
+6176,HANS ZHONG-HONG CHEN,2026,Calculus,189F,189,AlphaStar Triangulum,AlphaStar Academy,Honorable Mention (Top 50%),,,93
+6040,Ruoyu Zhou,2026,Calculus,191F,191,AlphaStar Sagittarius,AlphaStar Academy,Honorable Mention (Top 50%),,,93
+7551,Elaine Huang,2026,Calculus,198D,198,,,Honorable Mention (Top 50%),,,93
+6876,Katherine Ying,2026,Calculus,199F,199,,,Honorable Mention (Top 50%),,,93
+5856,Matt Li,2026,Calculus,202A,202,,,Honorable Mention (Top 50%),,,93
+7571,Ce Zhang,2026,Calculus,205E,205,,,Honorable Mention (Top 50%),,,93
+5901,Ritam Adhikari,2026,Calculus,213D,213,,,Honorable Mention (Top 50%),,,93
+7583,Vihaan Siramdas,2026,Calculus,214C,214,,,Honorable Mention (Top 50%),,,93
+7584,Aarav Agarwal,2026,Calculus,214D,214,,,Honorable Mention (Top 50%),,,93
+7596,Arnav Reddy,2026,Calculus,222D,222,,,Honorable Mention (Top 50%),,,93
+6121,Yakup Pala,2026,Calculus,226E,226,,,Honorable Mention (Top 50%),,,93
+6028,Janet Guan,2026,Calculus,229F,229,,,Honorable Mention (Top 50%),,,93
+7599,Warren Su,2026,Calculus,230C,230,,,Honorable Mention (Top 50%),,,93
+7608,Ray Zhang,2026,Calculus,237A,237,,,Honorable Mention (Top 50%),,,93
+6074,Tymon Tao,2026,Calculus,238A,238,,,Honorable Mention (Top 50%),,,93
+6190,Victor Tang,2026,Calculus,241C,241,,,Honorable Mention (Top 50%),,,93
+7614,Ashish Swaminathan,2026,Calculus,242C,242,,,Honorable Mention (Top 50%),,,93
+6229,Zenan Li,2026,Calculus,243A,243,,,Honorable Mention (Top 50%),,,93
+152,Derek Liu,2026,Calculus,243E,243,,,Honorable Mention (Top 50%),,,93
+5896,Nikhil Tharakan,2026,Calculus,245A,245,,,Honorable Mention (Top 50%),,,93
+7622,Rhea Narra,2026,Calculus,245D,245,,,Honorable Mention (Top 50%),,,93
+2500,Mehul Biala,2026,Calculus,252E,252,BISV Desert Bobcats,BISV,Honorable Mention (Top 50%),,,93
+6856,Everett Keninger,2026,Calculus,261E,261,,,Honorable Mention (Top 50%),,,93
+6232,Brandon Zhu,2026,Calculus,285E,285,,,Honorable Mention (Top 50%),,,93
+7680,Tyler Young,2026,Calculus,286E,286,,,Honorable Mention (Top 50%),,,93
+6052,Akshatha Arunkumar,2026,Calculus,287F,287,Monta Vista Clubs,Monta Vista High School,Honorable Mention (Top 50%),,,93
+1817,Liyan Xu,2026,Calculus,290A,290,,,Honorable Mention (Top 50%),,,93
+2649,Zukhil Subramanian,2026,Calculus,312A,312,,,Honorable Mention (Top 50%),,,93
+7740,Daniel Wen,2026,Calculus,334D,334,,,Honorable Mention (Top 50%),,,93
+2362,Lionel Ip,2026,Calculus,340A,340,,,Honorable Mention (Top 50%),,,93
+2358,Cris Chai,2026,Calculus,340B,340,,,Honorable Mention (Top 50%),,,93
+6248,Ethan Sun,2026,Calculus,340E,340,,,Honorable Mention (Top 50%),,,93
+5921,Sebastian Hong,2026,Calculus,341B,341,,,Honorable Mention (Top 50%),,,93
+7758,Daniel Jiang,2026,Calculus,348D,348,,,Honorable Mention (Top 50%),,,93
+2494,Sophia Fan,2026,Calculus,351E,351,,,Honorable Mention (Top 50%),,,93
+1734,Sohum Uttamchandani,2026,Calculus,354C,354,Lynbrook Sleepy,Lynbrook High School,Honorable Mention (Top 50%),,,93
+7771,Philip Kohr,2026,Calculus,357E,357,,,Honorable Mention (Top 50%),,,93
+6085,Anish Muralikrishnan,2026,Calculus,358E,358,,,Honorable Mention (Top 50%),,,93
+7790,Roman Perfetto,2026,Calculus,372C,372,,,Honorable Mention (Top 50%),,,93
+6787,Arnav Kumar,2026,Calculus,383A,383,,,Honorable Mention (Top 50%),,,93
+3851,Sachit Hegde,2026,Calculus,390D,390,,,Honorable Mention (Top 50%),,,93
+7841,Philip Dong,2026,Calculus,400C,400,,,Honorable Mention (Top 50%),,,93
+7845,Rajveer Dharkar,2026,Calculus,403A,403,,,Honorable Mention (Top 50%),,,93
+7852,Sidhant Ramasayam,2026,Calculus,413E,413,,,Honorable Mention (Top 50%),,,93
+7854,Rohit Dash,2026,Calculus,414B,414,,,Honorable Mention (Top 50%),,,93
+5793,Linus Tan,2026,Calculus,414E,414,,,Honorable Mention (Top 50%),,,93
+5795,Samir Acharya,2026,Calculus,416C,416,,,Honorable Mention (Top 50%),,,93

@@ -1,0 +1,206 @@
+student_id,student_name,year,subject,bmt_student_id,team_id,team,school,award,rank,score,mcp_rank
+21,David Fox,2026,Discrete,367F,367,Vihaan and his 5 goons,Goon Inc.,Top Scores,1,8,1
+19,Vihaan Gupta,2026,Discrete,367A,367,Vihaan and his 5 goons,Goon Inc.,Top Scores,2,7,2
+911,Eric Zou,2026,Discrete,008A,008,Koala,Koala,Top Scores,3,7,3
+6299,Max Wang,2026,Discrete,353E,353,Lynbrook Snow White,Lynbrook High School,Top Scores,4,7,4
+377,Xiaoran Han,2026,Discrete,338F,338,CCA Conspiracy,Canyon Crest Academy,Top Scores,5,7,5
+2506,Nathan Koo,2026,Discrete,001B,001,Lightning Chargers,DP+,High Distinction (Top 4%),,,10.5
+358,Franklin Zhou,2026,Discrete,058D,058,,,High Distinction (Top 4%),,,10.5
+1397,Sylvia Chen,2026,Discrete,123B,123,Harker Omega,The Harker School,High Distinction (Top 4%),,,10.5
+7443,Ryan Kim,2026,Discrete,132D,132,GMC Ammunition,Gunn Math Circle,High Distinction (Top 4%),,,10.5
+4282,Ethan Bao,2026,Discrete,222A,222,,,High Distinction (Top 4%),,,10.5
+2495,Edward Han,2026,Discrete,252A,252,BISV Desert Bobcats,BISV,High Distinction (Top 4%),,,10.5
+7659,Shulin Lu,2026,Discrete,270C,270,,,High Distinction (Top 4%),,,10.5
+1817,Liyan Xu,2026,Discrete,290A,290,,,High Distinction (Top 4%),,,10.5
+2434,Satyaki Sen,2026,Discrete,290C,290,,,High Distinction (Top 4%),,,10.5
+69,Connor Leong,2026,Discrete,367E,367,Vihaan and his 5 goons,Goon Inc.,High Distinction (Top 4%),,,10.5
+396,Elena Ahn Beckman,2026,Discrete,001A,001,Lightning Chargers,DP+,Distinguished HM (Top 20%),,,60
+7253,Rohan Daftuar,2026,Discrete,006F,006,High Tide Math,High Tide Math,Distinguished HM (Top 20%),,,60
+7265,Rishabh Saha,2026,Discrete,010C,010,,,Distinguished HM (Top 20%),,,60
+7290,Benjamin Dong,2026,Discrete,025A,025,Texas Alderaan,Austin Math Circle,Distinguished HM (Top 20%),,,60
+7163,Kelly Liu,2026,Discrete,025E,025,Texas Alderaan,Austin Math Circle,Distinguished HM (Top 20%),,,60
+5703,Ryan Lu,2026,Discrete,041B,041,,,Distinguished HM (Top 20%),,,60
+5845,Anika Sharma,2026,Discrete,042E,042,,,Distinguished HM (Top 20%),,,60
+6101,Jasper Verma,2026,Discrete,044E,044,,,Distinguished HM (Top 20%),,,60
+4192,Wenhai Rong,2026,Discrete,044F,044,,,Distinguished HM (Top 20%),,,60
+3825,Dylan Huang,2026,Discrete,045B,045,,,Distinguished HM (Top 20%),,,60
+6151,Leia Lin,2026,Discrete,047A,047,,,Distinguished HM (Top 20%),,,60
+4178,Sayan Singh,2026,Discrete,047E,047,,,Distinguished HM (Top 20%),,,60
+5821,Steven Yang,2026,Discrete,048C,048,,,Distinguished HM (Top 20%),,,60
+1947,Tejo Madhavarapu,2026,Discrete,074B,074,,,Distinguished HM (Top 20%),,,60
+6216,Ansh Taneja,2026,Discrete,076B,076,MVLA,MVLA Math,Distinguished HM (Top 20%),,,60
+6171,Gabriel Wang,2026,Discrete,095F,095,BIF Blue,BIF,Distinguished HM (Top 20%),,,60
+6213,Chris Chen,2026,Discrete,101D,101,,,Distinguished HM (Top 20%),,,60
+945,Alex Chen,2026,Discrete,101F,101,,,Distinguished HM (Top 20%),,,60
+1076,Kevin Li,2026,Discrete,108A,108,,,Distinguished HM (Top 20%),,,60
+238,Shamik Khowala,2026,Discrete,121A,121,Harker Sigma,The Harker School,Distinguished HM (Top 20%),,,60
+322,Andrew Shi,2026,Discrete,121B,121,Harker Sigma,The Harker School,Distinguished HM (Top 20%),,,60
+1043,Heather Wang,2026,Discrete,123D,123,Harker Omega,The Harker School,Distinguished HM (Top 20%),,,60
+1802,Daniel Zhu,2026,Discrete,124F,124,Harker Epsilon,The Harker School,Distinguished HM (Top 20%),,,60
+6131,Guiqing Eric Zhang,2026,Discrete,127C,127,Harker Beta,The Harker School,Distinguished HM (Top 20%),,,60
+7434,Keji Yuan,2026,Discrete,127E,127,Harker Beta,The Harker School,Distinguished HM (Top 20%),,,60
+7460,Ethan Ben-yehuda,2026,Discrete,146B,146,Bishop’s Kumquats,Bishops Math Club,Distinguished HM (Top 20%),,,60
+1590,Adrian Fong,2026,Discrete,146C,146,Bishop’s Kumquats,Bishops Math Club,Distinguished HM (Top 20%),,,60
+5819,Minxing Yang,2026,Discrete,155A,155,,,Distinguished HM (Top 20%),,,60
+7485,Anyang Chen,2026,Discrete,155D,155,,,Distinguished HM (Top 20%),,,60
+7494,Allen Li,2026,Discrete,161A,161,,,Distinguished HM (Top 20%),,,60
+6249,Roger Huynh,2026,Discrete,161D,161,,,Distinguished HM (Top 20%),,,60
+6251,Pavel Pomozov,2026,Discrete,164C,164,,,Distinguished HM (Top 20%),,,60
+3082,William Xiao,2026,Discrete,186A,186,,,Distinguished HM (Top 20%),,,60
+2499,Zi-Jie(Thomas) Ni,2026,Discrete,186C,186,,,Distinguished HM (Top 20%),,,60
+7525,Eli Lee,2026,Discrete,187A,187,,,Distinguished HM (Top 20%),,,60
+1807,Brandon Nam,2026,Discrete,189C,189,AlphaStar Triangulum,AlphaStar Academy,Distinguished HM (Top 20%),,,60
+4317,Daniel Li,2026,Discrete,189D,189,AlphaStar Triangulum,AlphaStar Academy,Distinguished HM (Top 20%),,,60
+7531,Alvin Gao,2026,Discrete,190E,190,,,Distinguished HM (Top 20%),,,60
+357,Ryan Bansal,2026,Discrete,191A,191,AlphaStar Sagittarius,AlphaStar Academy,Distinguished HM (Top 20%),,,60
+2717,Katherine Li,2026,Discrete,191D,191,AlphaStar Sagittarius,AlphaStar Academy,Distinguished HM (Top 20%),,,60
+2367,Liana Lee,2026,Discrete,192F,192,,,Distinguished HM (Top 20%),,,60
+5832,Eason Li,2026,Discrete,199B,199,,,Distinguished HM (Top 20%),,,60
+6120,Johann Qiu,2026,Discrete,199E,199,,,Distinguished HM (Top 20%),,,60
+912,Brett Chang,2026,Discrete,205A,205,,,Distinguished HM (Top 20%),,,60
+5749,Angela Wang,2026,Discrete,205C,205,,,Distinguished HM (Top 20%),,,60
+7581,Brian Zhang,2026,Discrete,213C,213,,,Distinguished HM (Top 20%),,,60
+6029,Hamsini Vegi,2026,Discrete,229C,229,,,Distinguished HM (Top 20%),,,60
+7601,Matthew Wang,2026,Discrete,230F,230,,,Distinguished HM (Top 20%),,,60
+1732,Yichen Wu,2026,Discrete,252B,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,60
+2433,Nathan Chen,2026,Discrete,252C,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,60
+1723,Gilbert Jiang,2026,Discrete,252D,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,60
+6282,Timothy Li,2026,Discrete,252F,252,BISV Desert Bobcats,BISV,Distinguished HM (Top 20%),,,60
+7675,Jason Wong,2026,Discrete,285A,285,,,Distinguished HM (Top 20%),,,60
+5623,Zhengyin Zhu,2026,Discrete,287A,287,Monta Vista Clubs,Monta Vista High School,Distinguished HM (Top 20%),,,60
+1973,Yuan Xing,2026,Discrete,287B,287,Monta Vista Clubs,Monta Vista High School,Distinguished HM (Top 20%),,,60
+6197,Peilin Lan,2026,Discrete,287C,287,Monta Vista Clubs,Monta Vista High School,Distinguished HM (Top 20%),,,60
+6038,Calvin Strohmann,2026,Discrete,287D,287,Monta Vista Clubs,Monta Vista High School,Distinguished HM (Top 20%),,,60
+7691,Eli Zhang,2026,Discrete,293C,293,,,Distinguished HM (Top 20%),,,60
+5984,Steven Brody,2026,Discrete,295A,295,,,Distinguished HM (Top 20%),,,60
+6206,Keshav Venkatesh,2026,Discrete,307C,307,,,Distinguished HM (Top 20%),,,60
+1809,Eli Ying,2026,Discrete,307D,307,,,Distinguished HM (Top 20%),,,60
+13,Michael Zhao,2026,Discrete,310D,310,,,Distinguished HM (Top 20%),,,60
+2666,Alan Lin,2026,Discrete,312D,312,,,Distinguished HM (Top 20%),,,60
+211,Chenghao Hu,2026,Discrete,327A,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,60
+2375,Simon Yang,2026,Discrete,327B,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,60
+7186,Kushal Jonnadula,2026,Discrete,327C,327,Random Math Team Red,Random Math,Distinguished HM (Top 20%),,,60
+7727,Abhinav Srinivas,2026,Discrete,328A,328,,,Distinguished HM (Top 20%),,,60
+7742,Patrick Zheng,2026,Discrete,335A,335,,,Distinguished HM (Top 20%),,,60
+2370,Junu Pae,2026,Discrete,335B,335,,,Distinguished HM (Top 20%),,,60
+6081,Aditya Bisain,2026,Discrete,335E,335,,,Distinguished HM (Top 20%),,,60
+6201,Rishav Bhattacharjee,2026,Discrete,335F,335,,,Distinguished HM (Top 20%),,,60
+338,Katrina Liu,2026,Discrete,336B,336,,,Distinguished HM (Top 20%),,,60
+7746,Joshua Hsu,2026,Discrete,337B,337,,,Distinguished HM (Top 20%),,,60
+379,Zhenghua Xie,2026,Discrete,338E,338,CCA Conspiracy,Canyon Crest Academy,Distinguished HM (Top 20%),,,60
+6211,Joshua Koo,2026,Discrete,347C,347,,,Distinguished HM (Top 20%),,,60
+6076,Aiden Zeng,2026,Discrete,347E,347,,,Distinguished HM (Top 20%),,,60
+1741,Tanish Kolhe,2026,Discrete,351D,351,,,Distinguished HM (Top 20%),,,60
+6122,William Tao,2026,Discrete,353B,353,Lynbrook Snow White,Lynbrook High School,Distinguished HM (Top 20%),,,60
+1798,Abhigyan Singh,2026,Discrete,354F,354,Lynbrook Sleepy,Lynbrook High School,Distinguished HM (Top 20%),,,60
+4166,Ian Kweon,2026,Discrete,358D,358,,,Distinguished HM (Top 20%),,,60
+389,Keshav Karumbunathan,2026,Discrete,367C,367,Vihaan and his 5 goons,Goon Inc.,Distinguished HM (Top 20%),,,60
+7785,Marcus Fang,2026,Discrete,369F,369,,,Distinguished HM (Top 20%),,,60
+1866,Jonathan Li,2026,Discrete,372B,372,,,Distinguished HM (Top 20%),,,60
+261,Dalbert Wu,2026,Discrete,383B,383,,,Distinguished HM (Top 20%),,,60
+3851,Sachit Hegde,2026,Discrete,390D,390,,,Distinguished HM (Top 20%),,,60
+6204,Anshul Panda,2026,Discrete,400E,400,,,Distinguished HM (Top 20%),,,60
+2425,Vedanth Chakravarthi,2026,Discrete,400F,400,,,Distinguished HM (Top 20%),,,60
+5798,Seojin Lee,2026,Discrete,408B,408,,,Distinguished HM (Top 20%),,,60
+3824,Dimitri Liveris,2026,Discrete,414D,414,,,Distinguished HM (Top 20%),,,60
+7236,Bryant Zhang,2026,Discrete,001C,001,Lightning Chargers,DP+,Honorable Mention (Top 50%),,,155
+5620,Luca Busracamwongs,2026,Discrete,002D,002,,,Honorable Mention (Top 50%),,,155
+1810,Edward Zeng,2026,Discrete,008F,008,Koala,Koala,Honorable Mention (Top 50%),,,155
+7264,Lawrence Ye,2026,Discrete,010B,010,,,Honorable Mention (Top 50%),,,155
+6402,Ethan Chang,2026,Discrete,012A,012,Davidson Academy Phoenix,Davidson Academy,Honorable Mention (Top 50%),,,155
+7288,Marcelo Villalta,2026,Discrete,018C,018,,,Honorable Mention (Top 50%),,,155
+7292,Carter Feng,2026,Discrete,025D,025,Texas Alderaan,Austin Math Circle,Honorable Mention (Top 50%),,,155
+2507,Zhoulei (Charlie) Huang,2026,Discrete,029F,029,,,Honorable Mention (Top 50%),,,155
+6247,Akhil Vuyyuru,2026,Discrete,037C,037,,,Honorable Mention (Top 50%),,,155
+7313,Lachlan Zhou,2026,Discrete,045E,045,,,Honorable Mention (Top 50%),,,155
+3085,Anthony Zhou,2026,Discrete,047D,047,,,Honorable Mention (Top 50%),,,155
+6205,Zhendi Cao,2026,Discrete,048D,048,,,Honorable Mention (Top 50%),,,155
+3170,Steven Shu,2026,Discrete,050A,050,,,Honorable Mention (Top 50%),,,155
+7325,Dylan Lee,2026,Discrete,050F,050,,,Honorable Mention (Top 50%),,,155
+7335,Sofia Fomin,2026,Discrete,060D,060,,,Honorable Mention (Top 50%),,,155
+7348,Lillian Yu,2026,Discrete,076A,076,MVLA,MVLA Math,Honorable Mention (Top 50%),,,155
+7037,Ella Feng,2026,Discrete,076C,076,MVLA,MVLA Math,Honorable Mention (Top 50%),,,155
+7356,Rithvik Prabhu,2026,Discrete,079A,079,,,Honorable Mention (Top 50%),,,155
+7160,Arnav Jadia,2026,Discrete,085D,085,,,Honorable Mention (Top 50%),,,155
+5659,Max Zhang,2026,Discrete,086B,086,,,Honorable Mention (Top 50%),,,155
+1812,Keith Li,2026,Discrete,095B,095,BIF Blue,BIF,Honorable Mention (Top 50%),,,155
+7397,Jimmy Fan,2026,Discrete,099B,099,,,Honorable Mention (Top 50%),,,155
+6147,Vihaan Paka-Hegde,2026,Discrete,111D,111,,,Honorable Mention (Top 50%),,,155
+7414,Shailen Bhatia,2026,Discrete,112D,112,,,Honorable Mention (Top 50%),,,155
+3148,Reya Doctor,2026,Discrete,115E,115,,,Honorable Mention (Top 50%),,,155
+7418,Sahanya Pallikonda,2026,Discrete,117A,117,,,Honorable Mention (Top 50%),,,155
+991,Haofang Zhu,2026,Discrete,121D,121,Harker Sigma,The Harker School,Honorable Mention (Top 50%),,,155
+1939,Kristiyan Kurtev,2026,Discrete,123C,123,Harker Omega,The Harker School,Honorable Mention (Top 50%),,,155
+7433,Mark Han,2026,Discrete,127D,127,Harker Beta,The Harker School,Honorable Mention (Top 50%),,,155
+6209,Mehul Bhattacharya,2026,Discrete,130D,130,,,Honorable Mention (Top 50%),,,155
+6157,Michael Ma,2026,Discrete,133F,133,,,Honorable Mention (Top 50%),,,155
+7444,Keshav Vasanth,2026,Discrete,135C,135,,,Honorable Mention (Top 50%),,,155
+7019,Michael Sun,2026,Discrete,146D,146,Bishop’s Kumquats,Bishops Math Club,Honorable Mention (Top 50%),,,155
+7072,Kiran She,2026,Discrete,146E,146,Bishop’s Kumquats,Bishops Math Club,Honorable Mention (Top 50%),,,155
+7473,Benjamin Ren,2026,Discrete,152E,152,,,Honorable Mention (Top 50%),,,155
+7491,Vishwasri Srinivasan,2026,Discrete,158A,158,,,Honorable Mention (Top 50%),,,155
+2657,Ethan Mui,2026,Discrete,164A,164,,,Honorable Mention (Top 50%),,,155
+6044,Yingkai Shao,2026,Discrete,180B,180,,,Honorable Mention (Top 50%),,,155
+1943,Taran Ajith,2026,Discrete,180C,180,,,Honorable Mention (Top 50%),,,155
+6950,Isabelle Hu,2026,Discrete,180D,180,,,Honorable Mention (Top 50%),,,155
+6134,Daniel Liao,2026,Discrete,180E,180,,,Honorable Mention (Top 50%),,,155
+6137,Andrew Sun,2026,Discrete,182B,182,,,Honorable Mention (Top 50%),,,155
+1920,Anish Roy,2026,Discrete,185D,185,,,Honorable Mention (Top 50%),,,155
+5837,Rebeca Costin,2026,Discrete,187B,187,,,Honorable Mention (Top 50%),,,155
+6097,James Micheltorena,2026,Discrete,187E,187,,,Honorable Mention (Top 50%),,,155
+6123,Paixiao Seeluangsawat,2026,Discrete,187F,187,,,Honorable Mention (Top 50%),,,155
+4625,Ashwin Shekhar,2026,Discrete,189E,189,AlphaStar Triangulum,AlphaStar Academy,Honorable Mention (Top 50%),,,155
+6176,HANS ZHONG-HONG CHEN,2026,Discrete,189F,189,AlphaStar Triangulum,AlphaStar Academy,Honorable Mention (Top 50%),,,155
+2496,Angela Chen,2026,Discrete,190A,190,,,Honorable Mention (Top 50%),,,155
+1722,Temujin Battulga,2026,Discrete,190D,190,,,Honorable Mention (Top 50%),,,155
+4598,Sameer Mallik,2026,Discrete,190F,190,,,Honorable Mention (Top 50%),,,155
+1763,Elizabeth Ying,2026,Discrete,192B,192,,,Honorable Mention (Top 50%),,,155
+7532,Ava Bull,2026,Discrete,192C,192,,,Honorable Mention (Top 50%),,,155
+1359,Alena Kutsuk,2026,Discrete,192D,192,,,Honorable Mention (Top 50%),,,155
+5955,Reece Ng,2026,Discrete,193D,193,AlphaStar Magellan,AlphaStar Academy,Honorable Mention (Top 50%),,,155
+5657,Emily Qian,2026,Discrete,197A,197,,,Honorable Mention (Top 50%),,,155
+5857,Ella Zheng,2026,Discrete,199A,199,,,Honorable Mention (Top 50%),,,155
+5824,Fred Huang,2026,Discrete,199C,199,,,Honorable Mention (Top 50%),,,155
+2498,Bokai Yan,2026,Discrete,199D,199,,,Honorable Mention (Top 50%),,,155
+5856,Matt Li,2026,Discrete,202A,202,,,Honorable Mention (Top 50%),,,155
+3079,Minkyul Kim,2026,Discrete,202C,202,,,Honorable Mention (Top 50%),,,155
+5953,Niral Poongovan,2026,Discrete,208A,208,,,Honorable Mention (Top 50%),,,155
+7061,Aniruddh Venkatesh,2026,Discrete,208C,208,,,Honorable Mention (Top 50%),,,155
+7593,Parth Tomar,2026,Discrete,219D,219,,,Honorable Mention (Top 50%),,,155
+6096,Alexander Yoon,2026,Discrete,221B,221,,,Honorable Mention (Top 50%),,,155
+6121,Yakup Pala,2026,Discrete,226E,226,,,Honorable Mention (Top 50%),,,155
+1771,Jonathan Yang,2026,Discrete,230E,230,,,Honorable Mention (Top 50%),,,155
+7610,Andrew Lau,2026,Discrete,238D,238,,,Honorable Mention (Top 50%),,,155
+6229,Zenan Li,2026,Discrete,243A,243,,,Honorable Mention (Top 50%),,,155
+5850,Jacob Liu,2026,Discrete,255F,255,,,Honorable Mention (Top 50%),,,155
+7647,Matthew Wang,2026,Discrete,259E,259,,,Honorable Mention (Top 50%),,,155
+1826,Chloe So,2026,Discrete,260A,260,,,Honorable Mention (Top 50%),,,155
+6141,William Mao,2026,Discrete,260E,260,,,Honorable Mention (Top 50%),,,155
+5880,Siddharth Suresh,2026,Discrete,269A,269,,,Honorable Mention (Top 50%),,,155
+4001,Derek Li,2026,Discrete,290E,290,,,Honorable Mention (Top 50%),,,155
+7695,Anisha Bhavsar,2026,Discrete,295E,295,,,Honorable Mention (Top 50%),,,155
+7711,Vishnu Anand,2026,Discrete,306E,306,,,Honorable Mention (Top 50%),,,155
+4350,Victor Wei,2026,Discrete,310A,310,,,Honorable Mention (Top 50%),,,155
+5860,Richard Zheng,2026,Discrete,310B,310,,,Honorable Mention (Top 50%),,,155
+7738,Elena Zhu,2026,Discrete,334B,334,,,Honorable Mention (Top 50%),,,155
+7748,Samuel Koslover,2026,Discrete,337F,337,,,Honorable Mention (Top 50%),,,155
+992,Aidan Bai,2026,Discrete,338A,338,CCA Conspiracy,Canyon Crest Academy,Honorable Mention (Top 50%),,,155
+28,Rohan Nayak Mallick,2026,Discrete,338B,338,CCA Conspiracy,Canyon Crest Academy,Honorable Mention (Top 50%),,,155
+5595,Junwon Jahng,2026,Discrete,338C,338,CCA Conspiracy,Canyon Crest Academy,Honorable Mention (Top 50%),,,155
+2358,Cris Chai,2026,Discrete,340B,340,,,Honorable Mention (Top 50%),,,155
+1742,NitinReddy Vaka,2026,Discrete,354A,354,Lynbrook Sleepy,Lynbrook High School,Honorable Mention (Top 50%),,,155
+2369,Sidharth Midhun,2026,Discrete,355D,355,,,Honorable Mention (Top 50%),,,155
+7765,Ryan Kim,2026,Discrete,355E,355,,,Honorable Mention (Top 50%),,,155
+4319,Derek Hu,2026,Discrete,357A,357,,,Honorable Mention (Top 50%),,,155
+2988,Aarav Ashwani,2026,Discrete,359A,359,,,Honorable Mention (Top 50%),,,155
+7775,Noah Muzuri,2026,Discrete,362C,362,,,Honorable Mention (Top 50%),,,155
+7776,Arhaan Dua,2026,Discrete,362D,362,,,Honorable Mention (Top 50%),,,155
+1029,Atticus Stewart,2026,Discrete,367B,367,Vihaan and his 5 goons,Goon Inc.,Honorable Mention (Top 50%),,,155
+383,Laura Wang,2026,Discrete,367D,367,Vihaan and his 5 goons,Goon Inc.,Honorable Mention (Top 50%),,,155
+7784,Alan Yu,2026,Discrete,368A,368,,,Honorable Mention (Top 50%),,,155
+2444,Kevin Lu,2026,Discrete,368F,368,,,Honorable Mention (Top 50%),,,155
+3119,Matthew Lau,2026,Discrete,374D,374,Saratoga 1,Saratoga High School,Honorable Mention (Top 50%),,,155
+4315,Brandon Chiu,2026,Discrete,387C,387,,,Honorable Mention (Top 50%),,,155
+2645,Michael Jian,2026,Discrete,387E,387,,,Honorable Mention (Top 50%),,,155
+7816,yu zongyou,2026,Discrete,388C,388,,,Honorable Mention (Top 50%),,,155
+7824,Nico Xiao,2026,Discrete,391E,391,,,Honorable Mention (Top 50%),,,155

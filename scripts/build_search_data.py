@@ -10,6 +10,11 @@ import subprocess
 import sys
 from pathlib import Path
 
+if __package__:
+    from .bmt_results_dedupe import HIGH_DISTINCTION, TOP_SCORES
+else:
+    from bmt_results_dedupe import HIGH_DISTINCTION, TOP_SCORES
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATABASE = REPO_ROOT / "database"
 STUDENTS_CSV = DATABASE / "students" / "students.csv"
@@ -25,6 +30,7 @@ CONTESTS_SKIP_FOR_SEARCH = {
 }
 
 BMT_CONTESTS = {"bmt", "bmt-algebra", "bmt-calculus", "bmt-discrete", "bmt-geometry"}
+BMT_HIGH_DISTINCTION_POINTS = 188  # per subject, before time decay
 SMT_CONTESTS = {"smt-general", "smt-algebra", "smt-calculus", "smt-discrete", "smt-geometry"}
 MPFG_SLUGS = {"mpfg", "mpfg-olympiad", "egmo"}  # Gender-restricted: count toward MCP-W only
 MATHCOUNTS_SLUG = "mathcounts-national-rank"
@@ -81,11 +87,11 @@ MCP_V2_PARAMS = {
     "pumac-a": {"default": (180, 10)},
     "pumac-b": {"default": (180, 10)},
     # General: database/contests/bmt/year=*/results.csv (subject column General); default = latest year General N
-    "bmt": {"default": (500, 10), 2023: (260, 10), 2024: (384, 10), 2025: (610, 10)},
-    "bmt-algebra": {2023: (344, 10), 2024: (598, 10), 2025: (650, 10)},
-    "bmt-calculus": {2023: (80, 10), 2024: (210, 10), 2025: (224, 10)},
-    "bmt-discrete": {2023: (192, 10), 2024: (332, 10), 2025: (316, 10)},
-    "bmt-geometry": {2023: (230, 10), 2024: (362, 10), 2025: (350, 10)},
+    "bmt": {"default": (500, 10), 2023: (260, 10), 2024: (384, 10), 2025: (610, 10), 2026: (1012, 10)},
+    "bmt-algebra": {2023: (344, 10), 2024: (598, 10), 2025: (650, 10), 2026: (906, 10)},
+    "bmt-calculus": {2023: (80, 10), 2024: (210, 10), 2025: (224, 10), 2026: (276, 10)},
+    "bmt-discrete": {2023: (192, 10), 2024: (332, 10), 2025: (316, 10), 2026: (410, 10)},
+    "bmt-geometry": {2023: (230, 10), 2024: (362, 10), 2025: (350, 10), 2026: (508, 10)},
     # SMT subjects: N ≈ 4 × published HM+ rows (HM = top 25%). General (smt-general) has no MCP tier.
     # "smt-general" default is N fallback for subject slugs only (not used for General MCP).
     "smt-general": {"default": (400, 10)},
@@ -621,20 +627,16 @@ def main() -> None:
             # Compute mcp_points from mcp_rank if MCP-eligible
             mcp_rank_str = (row.get("mcp_rank") or "").strip()
             award_raw = (row.get("award") or "").strip()
-            # BMT: Top Scores only earn MCP; DHM and HM are visible but scoreless.
-            # SMT subjects: all three tiers (Top Scores, Distinguished HM, Honorable Mention) earn MCP.
-            # SMT General has no MCP tier in contests.csv.
-            award_text = award_raw.casefold()
-            bmt_no_mcp = slug in BMT_CONTESTS and (
-                "distinguished hm" in award_text or "honorable mention" in award_text
-            )
-            tiered_no_mcp = bmt_no_mcp
             if mcp_tier and mcp_weight:
                 pts = None
+                # BMT General has no tier. Only ranked subject scores use the rank curve.
+                use_rank = slug not in BMT_CONTESTS or award_raw == TOP_SCORES
                 if slug in GRAND_SLAM_SLUGS:
                     award = award_raw
                     pts = compute_grand_slam_mcp_points(award, mcp_tier, mcp_weight)
-                if pts is None and mcp_rank_str and N > 0 and not tiered_no_mcp:
+                elif slug in BMT_CONTESTS and award_raw == HIGH_DISTINCTION:
+                    pts = BMT_HIGH_DISTINCTION_POINTS
+                if pts is None and mcp_rank_str and N > 0 and use_rank:
                     mcp_rank = float(mcp_rank_str)
                     pts = compute_mcp_points(
                         mcp_rank, N, mcp_tier, mcp_weight, min_pts=min_pts_for_mcp
